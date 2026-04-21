@@ -1,0 +1,410 @@
+{% load static %}
+<html>
+    <head>
+        <style>
+            div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 140%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 6px;
+    margin-left: 4px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 15px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0);  */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+.nav_bar ul {
+    list-style: none;      /* remove bullets */
+    display: flex;         /* makes items side by side */
+    margin: 0;
+    padding: 10px;
+}
+
+.nav_bar ul li {
+    padding: 4px 14px;
+}
+
+.nav_bar ul li a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+.Nirmaan_section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 60px;
+    background-color: #184b7a;
+    color: white;
+    border-radius: 25PX;
+}
+
+/* Video Styling */
+.video_part iframe {
+    width: 650px;
+    height: 380px;
+    border-radius: 12px;
+    border: 3px solid #9ed0e6;
+}
+
+/* Content Styling */
+.content_part {
+    max-width: 600px;
+}
+
+.content_part h1 {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.content_part p {
+    font-size: 20px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+.Team-members {
+    display: flex;              /* Makes items side by side */
+    justify-content: space-between; 
+    align-items: center;
+    gap: 20px;                  /* space between members */
+    padding: 40px;
+    background-color: #184b7a;
+    border-radius: 20px;
+}
+
+/* Each team card */
+.Team-members div {
+    background-color: #f4f6f9;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    width: 200px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.Team-members div:hover {
+    transform: translateY(-8px);
+}
+
+/* Image styling */
+.Team-members img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;     /* makes image circular */
+    object-fit: cover;
+    margin: 15px 0;
+}
+
+/* Heading */
+.Team-members h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Name */
+.Team-members p {
+    font-weight: bold;
+    margin-top: 10px;
+}
+.placements {
+    padding: 50px;
+    background-color:#184b7a;
+    border-radius: 20px;
+    margin: 40px;
+}
+
+.placements h1 {
+    text-align: center;
+    color:#f4f6f9;
+    margin-bottom: 20px;
+
+}
+
+.placements p {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 17px;
+    margin-bottom: 40px;
+    color: #f4f6f9;
+}
+
+/* Stats Section */
+.placement-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    background-color: rgb(16, 12, 12);
+    padding: 20px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border: 2px dashed whitesmoke;
+}
+
+.stat h2 {
+    font-size: 40px;
+    color: #214f78;
+}
+
+/* Gallery Title */
+.gallery-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Image Grid */
+.placement-pics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.placement-pics img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px groove white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.placement-pics img:hover {
+    transform: scale(1.05);
+}
+        </style>
+
+    </head>
+    <body>
+        <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp' %}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+       <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{% url 'home' %}" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'about' %}">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'departments' %}">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="{% url 'academics' %}">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'admissions' %}">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'gurukul_facilities' %}">Gurukul facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'achievements' %}">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'placements' %}">Placements</a>
+  </li>
+</ul>
+           
+        </div><br/>
+        <center><h1 style="color: white;background-color: #184b7a;margin:5px">NIRMAAN ORGANIZATION SUPPORTED BY STATE STREET , GHATKESAR</h1></center>
+
+       <div class="Nirmaan_section">
+
+    <div class="video_part">
+        <iframe 
+            src="https://www.youtube.com/embed/dorqZ7RCAR4"
+            title="Nirmaan TEDx Talk"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </div>
+    
+
+    <div class="content_part">
+        <h1>Who are we?</h1>
+
+        <p>
+            Nirmaan Organization, a BITS Pilani alumni-led NGO founded in 2005,
+            is dedicated to building a society where every individual, regardless
+            of their background, is empowered to thrive with equality, opportunity,
+            and compassion.
+        </p>
+
+        <p>
+            Through our Transformative empowerment programs in Education,
+            Skill Development & Entrepreneurship, Health & Well-being,
+            Rural & Community Development, Environmental Sustainability,
+            and Disaster Relief, we are creating opportunities to build
+            an inclusive and sustainable future for all.
+        </p>
+
+        <p class="video_source">
+            Video Source: TEDx Talks (YouTube)
+        </p>
+    </div>
+
+
+
+</div>
+ <center><h1 style="color: white;background-color: #184b7a;">TEAM MEMBERS</h1></center>
+<div class="Team-members">
+    <!-- <div class="Manager">
+        <h1>MANAGER</h1>
+    <img src="Srinivas.jpeg" alt="srinivas">
+    <p>P.SRINIVAS</p>
+    </div> -->
+    <div class="Admin">
+        <h1>ADMIN</h1>
+    <img src="{% static 'images/Sandeep.jpeg' %}" alt="sandeep">
+    <p>K.SANDEEP</p>
+    </div>
+     <div class="JAVA">
+        <h1>JAVA</h1>
+    <img src="{% static 'images/Lakshman.jpeg' %}" alt="lakshman">
+    <p>P.SAI LAKSHMAN</p>
+    </div>
+    <div class="Softskills">
+        <h1>SOFTSKILLS</h1>
+    <img src="{% static 'images/Sankar.jpeg' %}" alt="sankar">
+    <p>SANKARAN</p>
+    </div>
+    <div class="ites">
+        <h1>ITES</h1>
+    <img src="{% static 'images/Sahithi.jpeg' %}" alt="sahithi">
+    <p>K.SAHITHI</p>
+    </div>
+   
+    
+</div>
+<center><h1 style="color: #f4f6f9;background-color: #184b7a;">NIRMAAN PLACEMENTS</h1></center>
+<div class="placements">
+
+    <h1>PLACEMENTS & EMPOWERMENT</h1>
+
+    <p>
+        The placements serve as the core of empowerment, extensively addressed along with training in computer 
+        programming languages and soft skills at Nirmaan Ghatkesar Centre supported by State Street.
+
+        The placement program empowers women undergraduate students through structured, collaborative and 
+        activity-based training. Placement drives are organized through partnerships with various companies 
+        via field visits and HR interactions.
+
+        So far, two batches of final-year students (300+ candidates each) have participated in placement drives.
+    </p>
+
+    <div class="placement-stats">
+        <div class="stat">
+            <h2>280</h2>
+            <p>Placed (Previous Batch)</p>
+        </div>
+        <div class="stat">
+            <h2>120</h2>
+            <p>Placed (Present Batch)</p>
+        </div>
+        <div class="stat">
+            <h2>8</h2>
+            <p>Companies Participated</p>
+        </div>
+    </div>
+
+    <h2 class="gallery-title">Placement Drive Gallery</h2>
+
+    <div class="placement-pics">
+        <img src="{% static 'images/Graduation-day.jpeg' %}" alt="Graduation Day">
+        <img src="{% static 'images/np1.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np2.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np3.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np4.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np5.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np6.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np7.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np8.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np9.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np10.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np11.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np12.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np13.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np14.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np15.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np16.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np17.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np18.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np19.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np20.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np21.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np22.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np23.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np24.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np25.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np26.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np27.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np28.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np29.jpeg' %}" alt="placement">
+        <img src="{% static 'images/np30.jpeg' %}" alt="placement">
+    </div>
+
+</div>
+    </body>
+</html>

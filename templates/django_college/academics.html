@@ -1,0 +1,899 @@
+{% load static %}
+<html>
+    <head>
+<style>
+    div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 140%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 6px;
+    margin-left: 4px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 15px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0);  */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+.nav_bar ul {
+    list-style: none;      /* remove bullets */
+    display: flex;         /* makes items side by side */
+    margin: 0;
+    padding: 10px;
+}
+
+.nav_bar ul li {
+    padding: 4px 14px;
+}
+
+.nav_bar ul li a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+body{
+font-family: TimesNewRoman;
+background:#f5f5f5;
+}
+
+h2,h3{
+text-align:center;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+
+}
+
+th,td{
+border:1px solid black;
+border-radius: 17px;
+padding:8px;
+text-align:center;
+}
+
+th{
+background:#e6e6e6;
+padding: 4PX;
+}
+
+.break{
+color:red;
+font-weight:bold;
+}
+
+.lunch{
+color:red;
+font-weight:bold;
+}
+.syllabus{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.syllabus a{
+    text-decoration:none;
+    background:#2c3e50;
+    color:white;
+    padding:12px 25px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.syllabus a:hover{
+    background:#3498db;
+    transform:scale(1.05);
+}
+
+
+</style>
+    </head>
+    <body>
+        <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp' %}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+        <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{% url 'home' %}" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'about' %}">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'departments' %}">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="{% url 'academics' %}">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'admissions' %}">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'gurukul_facilities' %}">Gurukul facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'achievements' %}">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'placements' %}">Placements</a>
+  </li>
+</ul>
+           
+        </div><br/>
+        <center><h1 style="font-style: italic;font-weight: bolder;">Academics</h1></center>
+        <h2>TGSWRDCW MAHENDRAHILLS TIME TABLE FOR SEMESTER IV (AY-2025-26)</h2>
+<h3>BZC-2 SEM-IV THEORY BATCH – IIB I & PRACTICAL BATCHES – IIB I & IIB II</h3>
+
+<table>
+
+<tr>
+<th>DAY</th>
+<th>09:00-10:00AM</th>
+<th>10:00-11:00AM</th>
+<th>11:00-11:10AM</th>
+<th>11:10-12:10PM</th>
+<th>12:10-01:00PM</th>
+<th>01:00-02:00PM</th>
+<th>02:00-03:00PM</th>
+<th>03:00-04:00PM</th>
+<th>04:00-05:00PM</th>
+</tr>
+
+<tr>
+<td><b>MON</b></td>
+<td colspan="4">IIB I ZOO LAB (AS) / IIB II BOT LAB (CHLPS)</td>
+<td>TELUGU (LA)</td>
+<td class="lunch">LUNCH</td>
+<td>SEC-4 (CHS)</td>
+<td>ENGLISH (VR)</td>
+<td>Mindful Mondays</td>
+</tr>
+
+<tr>
+<td><b>TUE</b></td>
+<td>BOTANY (CHLPS)</td>
+<td>TELUGU (LA)</td>
+<td class="break">BREAK</td>
+<td>CHEMISTRY (GS)</td>
+<td colspan="4">IIB I BOT LAB (CHLPS) / IIB II ZOO LAB (AS)</td>
+<td>Tranquil Tuesdays</td>
+</tr>
+
+<tr>
+<td><b>WED</b></td>
+<td colspan="4">IIB I CHE LAB (GS) / IIB II CHE LAB (PS)</td>
+<td>NIRMAAN</td>
+<td class="lunch">LUNCH</td>
+<td>ENGLISH (VR)</td>
+<td>TELUGU (LA)</td>
+<td>Wellbeing Wednesdays</td>
+</tr>
+
+<tr>
+<td><b>THU</b></td>
+<td>CHEMISTRY (GS)</td>
+<td>BOTANY (CHLPS)</td>
+<td class="break">BREAK</td>
+<td>ENGLISH (VR)</td>
+<td>HS</td>
+<td class="lunch">LUNCH</td>
+<td>ZOOLOGY (BP)</td>
+<td>BOTANY REVISION (CHLPS)</td>
+<td>Tender Thursdays</td>
+</tr>
+
+<tr>
+<td><b>FRI</b></td>
+<td>ZOOLOGY (BP)</td>
+<td>ZOOLOGY (BP)</td>
+<td class="break">BREAK</td>
+<td>CHEMISTRY (GS)</td>
+<td>BOTANY (CHLPS)</td>
+<td class="lunch">LUNCH</td>
+<td>SEC-3 (GSL)</td>
+<td>SEC-3 (GSL)</td>
+<td>Flash Back Fridays</td>
+</tr>
+
+<tr>
+<td><b>SAT</b></td>
+<td>CHEMISTRY REVISION (GS)</td>
+<td>SEC-4 (CHS)</td>
+<td class="break">BREAK</td>
+<td>CHEMISTRY (GS)</td>
+<td>ZOOLOGY REVISION (BP)</td>
+<td class="lunch">LUNCH</td>
+<td>ZOOLOGY (BP)</td>
+<td>BOTANY (CHLPS)</td>
+<td>Sparkling Saturdays</td>
+</tr>
+
+</table>
+
+
+
+
+
+<h2>MBZC-2 SEM-IV THEORY BATCH - IIB2 & PRACTICAL BATCHES - IIB III & IIB V</h2>
+
+<table>
+
+<tr>
+<th>DAY</th>
+<th>09:00-10:00 AM</th>
+<th>10:00-11:00 AM</th>
+<th>11:00-11:10 AM</th>
+<th>11:10-12:10 PM</th>
+<th>12:10-01:00 PM</th>
+<th>01:00-02:00 PM</th>
+<th>02:00-03:00 PM</th>
+<th>03:00-04:00 PM</th>
+<th>04:00-05:00 PM</th>
+</tr>
+
+<tr>
+<td><b>MON</b></td>
+<td>MICROBIOLOGY (KS)</td>
+<td>CHEMISTRY (AP)</td>
+<td class="break">BREAK</td>
+<td>TELUGU (LA)</td>
+<td>ENGLISH (VR)</td>
+<td class="lunch">LUNCH</td>
+<td>ZOOLOGY (AS)</td>
+<td>CHEMISTRY REVISION (AP)</td>
+<td>Mindful Mondays</td>
+</tr>
+
+<tr>
+<td><b>TUE</b></td>
+<td colspan="4">IIB V MICRO LAB (KS) / IIB III ZOO LAB (BP)</td>
+
+<td>SEC-3 (GSL)</td>
+<td class="lunch" rowspan="5">LUNCH</td>
+<td>TELUGU (LA)</td>
+<td>HS</td>
+<td>Tranquil Tuesdays</td>
+</tr>
+
+<tr>
+<td><b>WED</b></td>
+<td colspan="4">IIB V ZOO LAB (AS) / IIB III MICRO LAB (KS)</td>
+
+<td>SEC-4 (CHSR)</td>
+<td>ZOOLOGY REVISION (AS)</td>
+<td>CHEMISTRY (AP)</td>
+<td>Wellbeing Wednesdays</td>
+</tr>
+
+<tr>
+<td><b>THU</b></td>
+<td colspan="4">IIB III CHE LAB (AP) / IIB V CHE LAB (PV)</td>
+
+<td>ZOOLOGY (AS)</td>
+<td>SEC-3 (GSL)</td>
+<td>MICROBIOLOGY (KS)</td>
+<td>Tender Thursdays</td>
+</tr>
+
+<tr>
+<td><b>FRI</b></td>
+<td>NIRMAAN</td>
+<td>CHEMISTRY (AP)</td>
+<td class="break">BREAK</td>
+<td>MICROBIOLOGY (KS)</td>
+<td>ZOOLOGY (AS)</td>
+<td>TELUGU (LA)</td>
+<td>ENGLISH (VR)</td>
+<td>Flash back Fridays</td>
+</tr>
+
+<tr>
+<td><b>SAT</b></td>
+<td>ZOOLOGY (AS)</td>
+<td>MICROBIOLOGY (KS)</td>
+<td class="break">BREAK</td>
+<td>SEC-4 (CHSR)</td>
+<td>CHEMISTRY (AP)</td>
+<td>ENGLISH (VR)</td>
+<td>MICROBIOLOGY REVISION (KS)</td>
+<td>Sparkling Saturdays</td>
+</tr>
+
+</table>
+<h2>NDZC-2 SEM-IV THEORY BATCH - IIB3 & PRACTICAL BATCHES - IIB IV & IIB V</h2>
+
+<table>
+
+<tr>
+<th>DAY</th>
+<th>09:00-10:00 AM</th>
+<th>10:00-11:00 AM</th>
+<th>11:00-11:10 AM</th>
+<th>11:10-12:10 PM</th>
+<th>12:10-01:00 PM</th>
+<th>01:00-02:00 PM</th>
+<th>02:00-03:00 PM</th>
+<th>03:00-04:00 PM</th>
+<th>04:00-05:00 PM</th>
+</tr>
+
+<tr>
+<td><b>MON</b></td>
+<td>NUTRITION (MJ)</td>
+<td>CHEMISTRY (RS)</td>
+<td class="break">BREAK</td>
+<td>TELUGU (KR)</td>
+<td>NUTRITION REVISION (MJ)</td>
+<td class="lunch" rowspan="6">LUNCH</td>
+<td>SEC-4 (MR)</td>
+<td>ZOOLOGY (AS)</td>
+<td>Mindful Mondays</td>
+</tr>
+
+<tr>
+<td><b>TUE</b></td>
+<td colspan="4">IIB V NUT LAB / IIB IV ZOO LAB (AS)</td>
+
+<td>CHEMISTRY (RS)</td>
+<td>ENGLISH (VR)</td>
+<td>HS</td>
+<td>Tranquil Tuesdays</td>
+</tr>
+
+<tr>
+<td><b>WED</b></td>
+<td colspan="4">IIB IV NUT LAB / IIB V ZOO LAB (AS)</td>
+
+<td>ZOOLOGY (AS)</td>
+<td>SEC-4 (MR)</td>
+<td>CHEMISTRY (RS)</td>
+<td>Wellbeing Wednesdays</td>
+</tr>
+
+<tr>
+<td><b>THU</b></td>
+<td colspan="4">IIB IV CHE LAB (RS) / IIB V CHE LAB (PS)</td>
+<td>TELUGU (KR)</td>
+<td>NUTRITION (MJ)</td>
+<td>SEC-3 (GSL)</td>
+<td>Tender Thursdays</td>
+</tr>
+
+<tr>
+<td><b>FRI</b></td>
+<td>CHEMISTRY (RS)</td>
+<td>NUTRITION (MJ)</td>
+<td class="break">BREAK</td>
+<td>ZOOLOGY (AS)</td>
+<td>ENGLISH (VR)</td>
+<td>SEC-3 (GSL)</td>
+<td>ZOOLOGY REVISION (AS)</td>
+<td>Flash back Fridays</td>
+</tr>
+
+<tr>
+<td><b>SAT</b></td>
+<td>TELUGU (KR)</td>
+<td>NIRMAAN</td>
+<td class="break">BREAK</td>
+<td>ZOOLOGY (AS)</td>
+<td>NUTRITION (MJ)</td>
+<td>CHEMISTRY REVISION (RS)</td>
+<td>ENGLISH (VR)</td>
+<td>Sparkling Saturdays</td>
+</tr>
+
+</table>
+<h2>BTBC-2 SEM-IV THEORY BATCH - IIB4 & PRACTICAL BATCHES - IIB VI & IIB VII</h2>
+
+<table>
+
+<tr>
+<th>DAY</th>
+<th>09:00-10:00 AM</th>
+<th>10:00-11:00 AM</th>
+<th>11:00-11:10 AM</th>
+<th>11:10-12:10 PM</th>
+<th>12:10-01:00 PM</th>
+<th>01:00-02:00 PM</th>
+<th>02:00-03:00 PM</th>
+<th>03:00-04:00 PM</th>
+<th>04:00-05:00 PM</th>
+</tr>
+
+<tr>
+<td><b>MON</b></td>
+<td>CHEMISTRY (PS)</td>
+<td>SEC-3 (GSL)</td>
+<td class="break">BREAK</td>
+<td>BIOTECH (NK)</td>
+<td>BOTANY (SVJ)</td>
+<td class="lunch" rowspan="2">LUNCH</td>
+<td>ENGLISH (VP)</td>
+<td>TELUGU (LA)</td>
+<td>Mindful Mondays</td>
+</tr>
+
+<tr>
+<td><b>TUE</b></td>
+<td colspan="4">IIB VI BIOTECH LAB (NK) / IIB VII BOT LAB (MVJ)</td>
+
+<td>CHEMISTRY (PS)</td>
+<td>BIOTECH (NK)</td>
+<td>ENGLISH (VP)</td>
+<td>Tranquil Tuesdays</td>
+</tr>
+
+<tr>
+<td><b>WED</b></td>
+<td>BOTANY (SVJ)</td>
+
+<td>BIOTECH (NK)</td>
+<td class="break">BREAK</td>
+<td>SEC-3 (GSL)</td>
+<td colspan="4">IIB VI CHE LAB (PS) / IIB VII CHE LAB (GS)</td>
+<td>Wellbeing Wednesdays</td>
+</tr>
+
+<tr>
+<td><b>THU</b></td>
+<td colspan="4">IIB VI BOT LAB (SVJ) / IIB VII BIOTECH LAB (NK)</td>
+<td>BOTANY (SVJ)</td>
+<td class="lunch" rowspan="3">LUNCH</td>
+<td>TELUGU (LA)</td>
+<td>ENGLISH (VP)</td>
+<td>Tender Thursdays</td>
+</tr>
+
+<tr>
+<td><b>FRI</b></td>
+<td>TELUGU (LA)</td>
+<td>NIRMAAN</td>
+<td class="break" rowspan="2">BREAK</td>
+<td>CHEMISTRY (PS)</td>
+<td>SEC-4 (CHS)</td>
+<td>BIOTECH REVISION (NK)</td>
+<td>BIOTECH (NK)</td>
+<td>Flash back Fridays</td>
+</tr>
+
+<tr>
+<td><b>SAT</b></td>
+<td>CHEMISTRY REVISION (PS)</td>
+<td>BOTANY (SVJ)</td>
+<td>CHEMISTRY (PS)</td>
+<td>SEC-4 (CHS)</td>
+<td>HS</td>
+<td>BOTANY REVISION (SVJ)</td>
+
+<td>Sparkling Saturdays</td>
+</tr>
+
+</table>
+<h2>BGC-2&BCBC-2 SEM-IV THEORY BATCH - IIB5 & PRACTICAL BATCHES - IIB VII & IIB VIII</h2>
+
+<table>
+
+<tr>
+<th>DAY</th>
+<th>09:00-10:00 AM</th>
+<th>10:00-11:00 AM</th>
+<th>11:00-11:10 AM</th>
+<th>11:10-12:10 PM</th>
+<th>12:10-01:00 PM</th>
+<th>01:00-02:00 PM</th>
+<th>02:00-03:00 PM</th>
+<th>03:00-04:00 PM</th>
+<th>04:00-05:00 PM</th>
+</tr>
+
+<tr>
+<td><b>MON</b></td>
+<td>BOTANY (MVJ)</td>
+<td>BIOCHEM/ GENETICS REVISION</td>
+<td class="break">BREAK</td>
+<td>CHEMISTRY REVISION (AP)</td>
+<td>CHEMISTRY (AP)</td>
+<td class="lunch" rowspan="2">LUNCH</td>
+<td>SEC-4 (AP)</td>
+<td>SEC-3 (GSL)</td>
+<td>Mindful Mondays</td>
+</tr>
+
+<tr>
+<td><b>TUE</b></td>
+<td colspan="4">IIB VIII CHE LAB (AP) / IIB VII BOT LAB (MVJ)</td>
+
+<td>CHEMISTRY (AP)</td>
+<td>ENGLISH (VP)</td>
+<td>HS</td>
+<td>Tranquil Tuesdays</td>
+</tr>
+
+<tr>
+<td><b>WED</b></td>
+<td>BIOCHEM/ GENETICS</td>
+
+<td>CHEMISTRY (AP)</td>
+<td class="break">BREAK</td>
+<td>BOTANY (MVJ)</td>
+<td colspan="4">IIB VIII BOT LAB (MVJ) / IIB VII CHE LAB (GS)</td>
+<td>Wellbeing Wednesdays</td>
+</tr>
+
+<tr>
+<td><b>THU</b></td>
+<td colspan="4">IIB VIII GEN LAB (KS) / IIB VII BIOCHEM LAB	</td>
+<td>TELUGU (LA)</td>
+<td class="lunch" rowspan="3">LUNCH</td>
+<td>BOTANY (MVJ)</td>
+<td>SEC-4 (AP)</td>
+<td>Tender Thursdays</td>
+</tr>
+
+<tr>
+<td><b>FRI</b></td>
+<td>CHEMISTRY (AP)</td>
+<td>BOTANY REVISION (MVJ)</td>
+<td class="break" rowspan="2">BREAK</td>
+<td>NIRMAAN</td>
+<td>BIOCHEM/ GENETICS</td>
+<td>ENGLISH (VP)</td>
+<td>TELUGU (LA)</td>
+<td>Flash back Fridays</td>
+</tr>
+
+<tr>
+<td><b>SAT</b></td>
+<td>SEC-3 (GSL)</td>
+<td>ENGLISH (VP)</td>
+<td>BIOCHEM/ GENETICS</td>
+<td>BOTANY (MVJ)</td>
+
+<td>BIOCHEM/ GENETICS</td>
+<td>TELUGU (LA)</td>
+
+<td>Sparkling Saturdays</td>
+</tr>
+
+</table>
+
+<!-- SEMESTER VI -->
+  <h2>TGSWRDCW MAHENDRAHILLS TIME TABLE FOR SEMESTER VI (AY-2025-26)</h2>
+<h3>BZC-3 SEM-VI THEORY BATCH - IIIB1 & PRACTICAL BATCHES - IIIB I & IIIB II</h3>
+<table>
+
+<tr>
+<th>DAY</th>
+<th>09:00-10:00AM</th>
+<th>10:00-11:00AM</th>
+<th>11:00-11:10AM</th>
+<th>11:10-12:10PM</th>
+<th>12:10-01:00PM</th>
+<th>01:00-02:00PM</th>
+<th>02:00-03:00PM</th>
+<th>03:00-04:00PM</th>
+<th>04:00-05:00PM</th>
+</tr>
+
+<tr>
+<td><b>MON</b></td>
+<td>Botany</td>
+<td >ZOOLOGY (BP)</td>
+<td class="break" rowspan="5">BREAK</td>
+<td>CS LAB</td>
+<td colspan="4">IIIB I BOTANY LAB (MVJ) / IIIB II ZOOLOGY LAB (BP)</td>
+<td>Botany</td>
+
+</tr>
+
+<tr>
+<td><b>TUE</b></td>
+<td>ENGLISH (VR)</td>
+<td>BOTANY (MVL)</td>
+<td>CS LAB</td>
+<td>TELUGU (SA)</td>
+<td class="lunch">LUNCH</td>
+<td colspan="2">PROJECT	</td>
+<td>Telugu</td>
+</tr>
+
+<tr>
+<td><b>WED</b></td>
+<td >CHEMISTRY (RS)</td>
+<td>TELUGU (SA)</td>
+
+<td>ZOOLOGY (BP)</td>
+
+<td colspan="4">IIIB II BOTANY LAB (CHLPS) / IIIB I ZOOLOGY LAB (BP)</td>
+<td>Chemistry</td>
+</tr>
+
+<tr>
+<td><b>THU</b></td>
+<td>TELUGU (SA)</td>
+<td>ENGLISH (VR)</td>
+
+<td>BOTANY (MVL)</td>
+<td>ZOOLOGY (BP)</td>
+
+<td class="lunch" rowspan="3">LUNCH</td>
+<td>HS</td>
+<td>CHEMISTRY (RS)</td>
+
+<td>Zoology </td>
+</tr>
+
+<tr>
+<td><b>FRI</b></td>
+<td>ENGLISH (VR)</td>
+<td>LIBRARY</td>
+
+<td>LIBRARY</td>
+<td>CHEMISTRY (RS)</td>
+
+<td colspan="2">PROJECT	</td>
+<td>English </td>
+
+</tr>
+
+<tr>
+<td><b>SAT</b></td>
+<td colspan="4">IIIB I CHEM LAB (RS) / IIIB II CHEM LAB (VS)</td>
+<td>CHEMISTRY (RS)</td>
+
+<td>BOTANY (MVL)</td>
+<td>ZOOLOGY (BP)</td>
+
+<td>Chemistry </td>
+
+</tr>
+
+</table>
+
+
+<h2>MBZC-3 SEM-VI THEORY BATCH - IIIB 2 & PRACTICAL BATCHES - IIIB III & IIIB V</h2>
+
+<table>
+
+<tr>
+<th>DAY</th>
+<th>09:00-10:00 AM</th>
+<th>10:00-11:00 AM</th>
+<th>11:00-11:10 AM</th>
+<th>11:10-12:10 PM</th>
+<th>12:10-01:00 PM</th>
+<th>01:00-02:00 PM</th>
+<th>02:00-03:00 PM</th>
+<th>03:00-04:00 PM</th>
+<th>04:00-05:00 PM</th>
+</tr>
+
+<tr>
+<td><b>MON</b></td>
+<td>TELUGU (SA)</td>
+<td>MICROBIOLOGY (SN)</td>
+<td class="break" rowspan="3">BREAK</td>
+<td>ZOOLOGY (BP)</td>
+<td colspan="4">IIIB III CHEM LAB (GS) / IIIB V CHEM LAB (RS)</td>
+<td>Microbiology </td>
+
+</tr>
+
+<tr>
+<td><b>TUE</b></td>
+<td >CHEMISTRY (GS)</td>
+
+<td>CS LAB</td>
+
+<td>MICROBIOLOGY (SN)</td>
+<td>ENGLISH (VR)</td>
+<td class="lunch" rowspan="5">LUNCH</td>
+<td colspan="2">PROJECT	</td>
+<td>Telugu </td>
+</tr>
+
+<tr>
+<td><b>WED</b></td>
+<td>ZOOLOGY (BP)</td>
+
+<td>ENGLISH (VR)</td>
+<td>LIBRARY</td>
+<td>HS</td>
+<td>CS LAB</td>
+<td>MICROBIOLOGY (SN)</td>
+<td>Chemistry</td>
+</tr>
+
+<tr>
+<td><b>THU</b></td>
+<td colspan="4">IIIB III ZOOLOGY LAB (BP) / IIIB V MICRO LAB (SN)</td>
+
+<td>CHEMISTRY (GS)</td>
+<td>ENGLISH (VR)</td>
+<td>ZOOLOGY (BP)</td>
+<td>Zoology</td>
+</tr>
+
+<tr>
+<td><b>FRI</b></td>
+<td>MICROBIOLOGY (SN)</td>
+<td>CHEMISTRY (GS)</td>
+<td class="break">BREAK</td>
+<td>ZOOLOGY (BP)</td>
+<td>TELUGU (SA)</td>
+<td colspan="2">PROJECT	</td>
+<td>ENGLISH</td>
+
+</tr>
+
+<tr>
+<td><b>SAT</b></td>
+<td colspan="4">IIIB III MICRO LAB (SN) / IIIB V ZOOLOGY LAB (KDB)			</td>
+<td>LIBRARY</td>
+
+<td>TELUGU (SA)</td>
+<td>CHEMISTRY (GS)</td>
+<td>Chemistry </td>
+
+</tr>
+
+</table>
+<h2>NDZC-3 SEM-VI THEORY BATCH - IIIB3 & PRACTICAL BATCHES - IIIB IV & III B V</h2>
+
+<table>
+
+<tr>
+<th>DAY</th>
+<th>09:00-10:00 AM</th>
+<th>10:00-11:00 AM</th>
+<th>11:00-11:10 AM</th>
+<th>11:10-12:10 PM</th>
+<th>12:10-01:00 PM</th>
+<th>01:00-02:00 PM</th>
+<th>02:00-03:00 PM</th>
+<th>03:00-04:00 PM</th>
+<th>04:00-05:00 PM</th>
+</tr>
+
+<tr>
+<td><b>MON</b></td>
+<td>ENGLISH (VR)</td>
+<td>ZOOLOGY (KDB)</td>
+<td class="break" rowspan="5">BREAK</td>
+<td>LIBRARY</td>
+<td colspan="4">IIIB IV CHEM LAB (VS) / IIIB V CHEM LAB (RS)</td>
+<td>Nutrition </td>
+
+</tr>
+
+<tr>
+<td><b>TUE</b></td>
+<td >ZOOLOGY (KDB)</td>
+
+<td>CHEMISTRY (VS)</td>
+
+<td>HS</td>
+<td>NUTRITION (MJ)</td>
+<td class="lunch">LUNCH</td>
+<td colspan="2">PROJECT		</td>
+<td>Telugu  </td>
+</tr>
+
+<tr>
+<td><b>WED</b></td>
+<td>ENGLISH (VR)</td>
+
+<td>ZOOLOGY (KDB)</td>
+<td>CHEMISTRY (VS)</td>
+<td colspan="4">IIIB IV ZOOLOGY LAB (KDB) / IIIB V NUTRITION LAB			</td>
+<td>Chemistry </td>
+
+</tr>
+
+<tr>
+<td><b>THU</b></td>
+<td>CHEMISTRY (VS)</td>
+
+<td>TELUGU (SA)</td>
+<td>NUTRITION (MJ)</td>
+<td>ZOOLOGY (KDB)</td>
+<td class="lunch" rowspan="3">LUNCH</td>
+<td colspan="2">CS LAB</td>
+<td>Zoology </td>
+</tr>
+
+<tr>
+<td><b>FRI</b></td>
+<td>NUTRITION (MJ)</td>
+<td>TELUGU (SA)</td>
+
+<td>CHEMISTRY (VS)</td>
+<td>LIBRARY</td>
+<td colspan="2">PROJECT	</td>
+<td>ENGLISH</td>
+
+</tr>
+
+<tr>
+<td><b>SAT</b></td>
+<td colspan="4">IIIB IV NUTRITION LAB / IIIB V ZOOLOGY LAB (KDB)			</td>
+<td>ENGLISH (VR)</td>
+
+<td>NUTRITION (MJ)</td>
+<td>TELUGU (SA)</td>
+<td>Chemistry </td>
+
+</tr>
+
+</table>
+<center><h1>SYLLABUS CONTENT</h1></center>
+<div class="syllabus">
+    
+    <a href="https://www.osmania.ac.in/syllabus2025-26/ug/B.Sc.%20Bioinformatics%20I&II%20Sem%20syllabus%202025-26.pdf">BIOINFORMATICS SYLLABUS</a>
+    <a href="https://www.osmania.ac.in/syllabus2025-26/ug/B.Sc.%20Biotechnology%20I&II%20sem%20syllabus%202025-26.pdf">BIOTECHNOLOGY SYLLABUS</a>
+    <a href="https://www.osmania.ac.in/syllabus2025-26/ug/B.Sc%20Microbiology%20I%20to%20VI%20sem%20syllabi%202025-26.pdf">MICROBIOLOGY SYLLABUS</a>
+    <a href="https://www.osmania.ac.in/Syllabua2024-2025/UG2024%202025/BSc%20Zoology%20UG%20Syllabus%202025-26.pdf">ZOOLOGY SYLLABUS</a>
+    <a href="https://www.osmania.ac.in/examination-results.php">EXAMINATION PORTAL</a>
+</div>
+
+
+    </body>
+</html>

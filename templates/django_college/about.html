@@ -1,0 +1,478 @@
+{% load static %}
+<html>
+    <head>
+       <style>
+        div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 140%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 8px;
+    margin-left: 5px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 20px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0);  */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+div.para h3{
+    font-weight: bolder;
+    font-size: 45px;
+    color: rgb(235, 6, 22);
+    
+}
+
+div.para p,h3{
+     color:floralwhite; 
+    font-size: 30px;
+    font-style:oblique;
+    margin-left: 5px;
+    padding-left: 3px;
+}
+/* div.main{
+    background-image: url("building.jpeg");
+} */
+ 
+        .about-principal {
+    display: flex;
+    align-items: center;   /* vertical alignment */
+    gap: 25px;
+    padding: 20px;
+}
+.nav_bar {
+    background-color: yellow;
+    font-style: italic;
+    font-size: 100%;
+    border: 3px solid black;
+    border-radius: 15px;
+    margin: 5px;
+    /* overflow: auto; */
+}
+
+.nav_bar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0;
+    padding: 10px 0;
+}
+
+.nav_bar ul li {
+    border-right: 1px solid black;
+    padding: 8px 12px;
+    white-space: nowrap;
+}
+
+.nav_bar ul li:last-child {
+    border-right: none;
+}
+
+.nav_bar ul li a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+
+.nav_bar ul li a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+.about-principal p {
+    flex: 2;               /* text takes more space */
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 20px;
+    color: black;
+}
+
+.about-principal img {
+    flex: 1;
+    width: 480px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #2e7d32;
+}
+.comittee-candidates ul li{
+    list-style-position: inside;
+    color: black;
+    font-size: xx-large;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0px;
+}
+
+/* Committee Card */
+.comittee-candidates {
+    /* background-color: lightblack ;  */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.comittee-candidates:hover {
+    transform: translateY(-5px);
+}
+
+/* Remove default ul styling */
+.comittee-candidates ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Coordinator Title */
+.comittee-candidates ul li:first-child {
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #2c3e50;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Member Names */
+.comittee-candidates ul li:not(:first-child) {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 24px;
+}
+
+/* Remove border from last member */
+.comittee-candidates ul li:last-child {
+    border-bottom: 1px solid #eee;
+}
+       </style>
+    </head>
+    <body>
+        <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp' %}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+        <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{% url 'home'%}" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'about'%}">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'departments' %}">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="{% url 'academics'%}">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'admissions'%}">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'gurukul_facilities' %}">Facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'achievements' %}">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'placements' %}">Placements</a>
+  </li>
+</ul>
+           
+        </div><br/>
+        <div class="about-principal">
+            <p>
+                Telangana Social Welfare Residential Degree  College for Women, Mahendrahills, is a specialized college offering courses in life sciences, affiliated to Osmania University under TSWREIS.
+
+
+Our college caters to the needs of higher education of girls in Life sciences and has maintained its accessibility to all sections of the society, especially for the economically marginalized girls.
+
+
+ The college was established in the year 2017 and is located amid serene landscape near National Fuel Corporation, Ghatkesar, Medchal District of Telangana. 
+
+The college is effectively extending educational services with high qualified and well experienced faculty empowering young women since its inception. The college has paved the way in imparting knowledge with practicality to students for their future career.
+            </p>
+            <img src="{% static 'images/Snehalatha.jpeg' %}" alt="Principal">
+        </div>
+        <hr />
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">CGC COORDINATOR: M.VIJAYABHARATHI</li>
+                <li>M.Vijayalaxmi</li>
+                <li>P.Supriya</li>
+                <li>Ch.Swaroopa Rani</li>
+                <li>M.Ramya Sri</li>
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">EXAMINATION COORDINATOR: G.N.RAJINI</li>
+                <li>Laxmi Asi Reddy</li>
+                <li>Sumathi Natarajan</li>
+                <li>ChLp Shivakumari</li>
+                <li>B.Prathyusha</li>
+                <li>A.Supriya</li>
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">CULTURAL COMMITTEE COORDINATOR: S.ANURADHA</li>
+                <li>K.Radhika</li>
+                <li>B.Prathyusa</li>
+                <li>V.Padmaja</li>
+                
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul >
+                <li style="list-style-type: none;">MESS COMMITTEE COORDINATOR: S.VYJAYANTHI</li>
+                <li>M.Ramya Sri</li>
+                <li>Swaroopa</li>
+                
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">NAAC & IQAC COMMITTEE COORDINATOR: B.SIRISHA</li>
+                <li>N.Kavitha</li>
+                
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">DISPLANE COMMITTEE COORDINATOR: P.VASANTHA</li>
+                <li>V.Jyothi</li>
+                <li>P.Supriya</li>
+                <li>All House Parents</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">ANTIRAGGING COMMITTEE COORDINATOR: V.RAJITHA</li>
+                <li>CH.Swaroopa Rani</li>
+                
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">TIMETABLE COMMITTEE COORDINATOR: P.VASANTHA</li>
+                <li>P.Vasantha</li>
+                <li>M.Annapoorna</li>
+                <li>M.Jyothirmayi</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">SCRAP&HKC COMMITTEE COORDINATOR: V.JYOTHI</li>
+                <li>P.Vasantha</li>
+                <li>M.Annapoorna</li>
+                <li>M.Jyothirmayi</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">DAR COMMITTEE COORDINATOR: CHLP.Shivakumari</li>
+                
+                <li>All House Parents</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">V4G&TASK&PLACEMENT COMMITTEE COORDINATOR: V.RAJITHA</li>
+                <li>S.Vyjyanthi</li>
+                <li>N.Sumathi</li>
+               
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">WOMEN PROTECTION CELL COMMITTEE COORDINATOR: V.JYOTHI</li>
+                <li>V.Swathi</li>
+                
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">WEBSITE&MAGAZINE ANNUAL REPORT COMMITTEE COORDINATOR: G.SUMALATHA</li>
+                <li>M.Vijayabharathi</li>
+                <li>All Department HODs</li>
+                
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">GRIEVANCE&REDRESSAL COMMITTEE COORDINATOR: K.DURGA BHAVANI</li>
+                <li>K.Swetha</li>
+                <li>A.Supriya</li>
+                <li>B.Prathyusha</li>
+                <li>M.Vijaya bharathi</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">STUDENT WELFARE CELL(SC,ST&BC) COMMITTEE COORDINATOR: P.VASANTHA</li>
+                <li>V.Jyothi</li>
+                <li>G.N.Rajini</li>
+                <li>M.Jyothimayi</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">NSS COMMITTEE COORDINATOR: M.JYOTHIRMAYI</li>
+                <li>B.shirisha</li>
+                <li>M.Annapoorna</li>
+                <li>Ch.Swaroopa Rani</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">HEALTH COMMITTEE COORDINATOR: P.VASANTHA</li>
+                <li>Dr.N.Saroja</li>
+                <li>PD & All House Parents</li>
+               
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">LIBRARY COMMITTEE COORDINATOR: P.VASANTHA</li>
+                <li>G.N.Rajini</li>
+                
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">SANITIZATION COMMITTEE COORDINATOR: P.VASANTHA</li>
+                <li>Dr.N.Saroja</li>
+               
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">NPTEL/SWAYAM COMMITTEE COORDINATOR: P.VASANTHA</li>
+                <li>G.Sumalatha</li>
+                <li>V.Rajitha</li>
+                <li>S.Vyjayanthi</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">NIRMAAN COMMITTEE:</li>
+                <li>K.Swetha</li>
+                <li>K.Durga Bhavani</li>
+                
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">STUDENTCOUNSELLING COMMITTEE COORDINATOR: CHLP.SHIVA KUMARI</li>
+                <li>M.Ramyasri</li>
+                <li>P.Vasantha</li>
+                <li>Ch.Swaroop rani</li>
+
+            </ul>
+
+        </div><hr/>
+        <div class="comittee-candidates">
+            <ul>
+                <li style="list-style-type: none;">RESEARCH COMMITTEE COORDINATOR: CH.SWAROOPA RANI</li>
+                <li>R.Savitha</li>
+                <li>V.Swathi</li>
+                <li>N.Sumathi</li>
+                <li>S.Anuradha</li>
+
+            </ul>
+
+        </div>
+
+    </body>
+</html>

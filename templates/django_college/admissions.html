@@ -1,0 +1,224 @@
+{% load static %}
+<html>
+    <head>
+        <style>
+            th,td{
+                border:2px solid rgba(8, 216, 244, 0.938);
+                text-align: center;
+                font-style: italic;
+                padding: 60px;
+                
+                
+                }
+            table{
+                width: 100%;
+               
+            }
+            td,th{
+                padding: 10px;
+                border-radius: 40px;
+                
+            }
+            div.tablee{
+               background: 
+        linear-gradient(
+            rgba(255, 255, 255, 0.75),
+            rgba(255, 255, 255, 0.75)
+        ),
+        url("admissions.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        font-style: italic;
+         
+            }
+             div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 140%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 8px;
+    margin-left: 5px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 20px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0); */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+.nav_bar ul{
+    list-style: none;
+    display: flex;              /* makes items side by side */
+    justify-content: space-around;
+    padding: 0;
+    margin: 0;
+}
+
+.nav_bar ul li{
+    border-right: 1px solid black;
+    padding: 8px 15px;
+}
+
+.nav_bar ul li:last-child{
+    border-right: none;
+}
+
+.nav_bar ul li a{
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+
+.nav_bar ul li a:hover{
+    color: red;
+    text-decoration: underline;
+}
+        </style>
+    </head>
+    <body>
+         <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp' %}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+       <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{% url 'home' %}" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'about' %}">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'departments' %}">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="{% url 'academics' %}">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'admissions' %}">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'gurukul_facilities' %}">Gurukul facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'achievements' %}">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'placements' %}">Placements</a>
+  </li>
+</ul>
+           
+        </div>
+           
+        
+           <div class="tablee">
+            <center><h1>Admissions</h1></center>
+       <center> <p>Admissions are open during the month of june and july every year.Admissions are offered in life sciences stream as per Telangana, 
+           State Government norms.Eligible candidates are selected through a transparent admission process following reservation policies.
+           Interested students are advised to check the eligibility criteria,important dates, and required documents before applying .
+           Join TGSWRDC Mahendrahills to build a strong foundation for higher education , skill development , and a successfull carrer.</p></center>
+            <table>
+                <tr>
+                  <th>S.No</th>  
+                  <th>Name of Degree</th>
+                  <th>Offered Courses</th>
+                  <th>Intake</th>
+                </tr>
+                <tr>
+                    <td>01</td>
+                    <td>B.Sc</td>
+                    <td>Botony,Zoology,Chemistry(BZC)</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>B.Sc</td>
+                    <td>Microbiology,Zoology,Chemistry(MBZC)</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>B.Sc</td>
+                    <td>Nutrition,Dietitics,Zoology(NDZC)</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>04</td>
+                    <td>B.Sc</td>
+                    <td>Biotechnology, Botony,Chemistry(BTBC)</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>05</td>
+                    <td>B.Sc</td>
+                    <td>Bioinformation, Biotechnology,Chemistry(BIBTC)</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>06</td>
+                    <td>B.Sc</td>
+                    <td>Botany,Genetics,Chemistry(BGC)</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>07</td>
+                    <td>B.Sc</td>
+                    <td>Botany,Biochemistry,Chemistry(BCBC)</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>08</td>
+                    <td>B.Sc</td>
+                    <td>Microbiology,Chemistry,Computer Science(MBCCS)</td>
+                    <td>40</td>
+                </tr>
+            </table>
+           </div>
+    </body>
+</html>

@@ -1,0 +1,230 @@
+{% load static %}
+<html>
+    <head>
+     <style>
+        div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 120%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 5px;
+    margin-left: 5px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 20px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0);  */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+ul{
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+ul li{
+    padding: 10px 20px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+}
+ul li a:hover{
+    color: red;
+    
+}
+/* Contact Section */
+
+.contact_box{
+    margin:40px auto;
+    width:50%;
+    border:2px solid black;
+    border-radius:10px;
+    padding:20px;
+    background-color:#f5f5f5;
+    text-align:center;
+}
+
+.contact_box h3{
+    font-size:26px;
+    color:darkblue;
+}
+
+.contact_box p{
+    font-size:18px;
+    margin:10px;
+}
+.leaders{
+    display:flex;
+    justify-content:center;
+    gap:120px;
+    margin-top:40px;
+    text-align:center;
+}
+
+.leader img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    background:#eee;
+    padding:10px;
+}
+
+.leader h3{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.leader p{
+    font-size:16px;
+    color:#333;
+}
+.location_box{
+    width:70%;
+    margin:40px auto;
+    text-align:center;
+}
+
+.location_box h3{
+    font-size:26px;
+    color:darkblue;
+    margin-bottom:15px;
+}
+
+.location_box iframe{
+    width:100%;
+    height:350px;
+    border:2px solid black;
+    border-radius:10px;
+}
+     </style>
+     
+    </head>
+    <body>
+      <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp' %}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+       <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{% url 'home' %}" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'about' %}">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'departments' %}">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="{% url 'academics' %}">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'admissions' %}">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'gurukul_facilities' %}">Gurukul facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'achievements' %}">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'placements' %}">Placements</a>
+  </li>
+</ul>
+           
+        </div><br/>
+        <div class="leaders">
+
+<div class="leader">
+<img src="{% static 'images/Contact1.jpg' %}" alt="Sri Adluri Laxman Kumar">
+<h3>SRI ADLURI LAXMAN KUMAR</h3>
+<p>Hon’ble Minister</p>
+</div>
+
+<div class="leader">
+<img src="{% static 'images/Contact2.jpg' %}" alt="Sri Anumula Revanth Reddy">
+<h3>SRI ANUMULA REVANTH REDDY</h3>
+<p>Hon’ble Chief Minister</p>
+</div>
+
+</div>
+        <div class="contact_box">
+
+<h3>Contact Us</h3>
+
+<p><b>Phone:</b> 9121004524</p>
+
+<p><b>Email:</b> prl-rdc-mhls-swrs@telangana@gmail.com</p>
+
+</div>
+
+<div class="location_box">
+
+<h3>Our Location</h3>
+
+<p>
+TGSWRDC (Women), Mahendrahills <br>
+Mahendrahills, Secunderabad, Telangana
+</p>
+
+<iframe 
+src="https://www.google.com/maps?q=Mahendra%20Hills%20Secunderabad&output=embed">
+</iframe>
+
+</div>
+       
+     </div>
+    </body>
+</html>

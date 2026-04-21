@@ -1,0 +1,597 @@
+{% load static %}
+<html>
+    <head>
+        <style>
+            body {
+            font-family: Arial, sans-serif;
+            background-color: url("building.jpeg");
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            background-color: lightyellow;
+
+        }
+
+        .container {
+    display: flex;
+    flex-direction: column;   /* ONE BY ONE */
+    gap: 25px;
+    padding: 20px;
+}
+
+/* Individual HOD card */
+.hod-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #ffffff;
+    border: 2px solid #2e7d32;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    max-width: 1100px;
+    margin: auto;
+    background-color: lightcyan;
+}
+
+/* Headings */
+.hod-card h1 {
+    font-size: 22px;
+    color: darkgreen;
+    margin-bottom: 5px;
+}
+
+/* Name */
+.hod-card p:first-of-type {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+/* Image */
+.hod-card img {
+    width: 200px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #444;
+    margin: 20px 0;
+}
+
+/* Description text */
+.hod-card p {
+    text-align: justify;
+    line-height: 1.2;
+    font-size: 15px;
+}
+        
+    div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 140%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 8px;
+    margin-left: 7px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 15px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0);  */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+.nav_bar ul {
+    list-style: none;      /* remove bullets */
+    display: flex;         /* makes items side by side */
+    margin: 0;
+    padding: 10px;
+}
+
+.nav_bar ul li {
+    padding: 6px 10px;
+}
+
+.nav_bar ul li a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+
+
+        
+        </style>
+
+    </head>
+    <body>
+         <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp' %}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+        <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{% url 'home' %}" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'about' %}">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'departments' %}">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="{% url 'academics'%}">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'admissions'%}">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'gurukul_facilities'%}">Facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'achievements'%}">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'contact'%}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'placements'%}">Placements</a>
+  </li>
+</ul>
+           
+        </div>
+         <center><h1 style="font-style: italic;background-color: darkturquoise;">Departmental Details</h1></center>
+
+        <div class="container">
+           
+        <div class="hod-card">
+            <h1>ENGLISH(H.O.D):</h1>
+            <p>V.Rajitha</p>
+            <p>M.A ENGLISH , B.Ed , Ph.D</p>
+            <img src="{% static 'images/rajitha.jpeg'%}" alt="rajitha photo">
+            <p>
+                TGSWRDC Mahendrahills – Academic Activities (2025–26)
+
+During the academic year 2025–26, Telangana Social Welfare Residential Degree College (TGSWRDC), Mahendrahills, implemented a variety of innovative student-centred academic activities to enhance learning outcomes and communication skills. The English Department actively promoted experiential and participatory learning methods to make the teaching–learning process engaging and productive.
+
+Language enrichment activities such as Scrabble – The Crossword Game were conducted to improve students’ vocabulary, spelling accuracy, and word formation skills in an enjoyable manner. Interactive classroom strategies including Running Dictation, Board Race, and the “Don’t Say Yes or No” pair activity encouraged active participation, quick thinking, and collaborative learning among students.
+
+Group presentations formed an integral part of classroom instruction. Students worked in teams to analyse prose and poetry topics, discuss ideas, and present their understanding before the class, thereby strengthening confidence, critical thinking, and public speaking abilities. Collaborative learning sessions enabled peer interaction, doubt clarification, and shared knowledge construction, helping students retain concepts more effectively.
+Regular debate sessions were also organized to develop communication competence, analytical reasoning, and argumentative skills. Through these structured academic practices, the college fostered an interactive learning environment that promoted creativity, teamwork, and holistic student development throughout the academic year.
+TGSWRDC Mahendrahills – Academic and Co-curricular Activities (2025–26) 
+The Department of English 
+
+During the academic year 2025–26, TGSWRDC Mahendrahills organized several academic and skill-development activities aimed at enhancing students’ language proficiency, literacy awareness, and career readiness. International Literacy Day was celebrated with student participation through speeches, charts, and skits to promote multilingual understanding and social awareness. The English Department strengthened learning through the establishment of an E-Resource and Reading Room, encouraging students to develop reading habits and independent learning skills.
+Career-oriented initiatives such as placement support sessions, resume preparation, grooming workshops, and guidance for competitive examinations were conducted in collaboration with CGC, TASK, and Nirmaan. English language learning was enriched through vocabulary activities, grammar games, dialogue delivery, role plays, and ICT-enabled sessions using digital platforms. Movie screenings, documentaries, and drama performances further supported experiential learning. These initiatives collectively fostered communication skills, critical thinking, creativity, and holistic student development within an engaging academic environment.
+The English Department of TGSWRDC Mahendrahills organized International Literacy Day
+
+language-learning activities including International Literacy Day celebrations, vocabulary-building exercises, and writing enhancement programs. Students actively participated in games, discussions, and creative writing tasks, improving communication, vocabulary, and writing skills while fostering confidence, collaboration, and active learning process continues as a part of experiential learning throughout the academic year.
+
+            </p>
+           <div class="English_dept">
+             <img src="{% static 'images/Eng1.jpeg' %}" alt="eng1">
+             <img src="{% static 'images/Eng2.jpeg' %}" alt="eng2">
+             <img src="{% static 'images/Eng3.jpeg' %}" alt="eng3">
+             <img src="{% static 'images/Eng4.jpeg' %}" alt="eng4">
+             <img src="{% static 'images/Eng5.jpeg' %}" alt="eng5">
+             <img src="{% static 'images/Eng6.jpeg' %}" alt="eng6">
+             <img src="{% static 'images/Eng7.jpeg' %}" alt="eng7">
+             <img src="{% static 'images/Eng8.jpeg' %}" alt="eng8">
+           </div>
+        </div><br/>
+         <div class="hod-card">
+            <h1>TELUGU(H.O.D):</h1>
+            <p>DR.S.ANURADHA</p>
+             <p>M.A TELUGU , B.Ed , Ph.D</p>
+            <img src="{% static 'images/Anuradha.jpeg'%}" alt="Anuradha_photo">
+            <p>తెలంగాణ రాష్ట్ర గ్రామీణ, పేద విద్యార్థుల కోసం ప్రతిష్టాత్మకంగా స్థాపించిన తెలంగాణ సాంఘిక సంక్షేమ గురుకుల మహిళా డిగ్రీ కళాశాలలో, 
+              మహేంద్ర హిల్స్ డిగ్రీ కళాశాల ఒకటి‌. మా కళాశాల 2017లో "లైఫ్ సైన్సెస్" కోర్సుల కోసం ప్రత్యేకంగా స్థాపించబడింది. 500 కు పైగా విద్యార్థులతో 
+              అత్యున్నత విద్యార్హత కలిగిన అధ్యాపకుల చేత విద్యార్థుల సామాజిక సాధికారత, సర్వతోముఖాభివృద్ధి లక్ష్యంగా విద్యాబోధన విజయవంతంగా 
+              కొనసాగుతున్నది. బోధనాభ్యసనలో భాగంగా మా తెలుగు శాఖ ప్రతి సంవత్సరము మాతృభాషా దినోత్సవాలను, వివిధ కవుల జయంతులను 
+              నిర్వహిస్తున్నాము. మన సంస్కృతిని ప్రతిబింబించే బతుకమ్మ ఉగాది మొదలగు పండగలకు సాంస్కృతిక కార్యక్రమాలు కవి సమ్మేళనాలు 
+              నిర్వహిస్తున్నాము.
+              విద్యార్థులకు సాహిత్యం పట్ల అభిరుచి, జ్ఞానాన్ని పెంపొందించే విధంగా వివిధ కార్యాశాలలకు యువ రచయితల  సదస్సులకు మా విద్యార్థినులను
+               తీసుకొని వెళ్లి ప్రోత్సహిస్తున్నాము. అదేవిధంగా మా కళాశాలలో కూడా అనేక జాతీయ సదస్సులను నిర్వహించాము అందులో ప్రముఖమైనవి తెలుగు
+                భాష  ఔన్నత్యము, జ్ఞానపీఠ త్రయము, పద్య సౌందర్యం. మా కళాశాల విద్యార్థుల సృజనాత్మక రచనలను “ముగ్గురు ముచ్చట్లు”, “ఒంటరిగది”, 
+                “మాటల దరువు”, “భావలోగిలి“ ఒకటి మరియు రెండు. ఇలా పుస్తక రూపంలో ముద్రించుకొని ప్రముఖులచే విడుదల చేసుకున్నాము. తెలుగు పీజీలో 
+                మా విద్యార్థినులు వివిధ యూనివర్సిటీలలో మంచిర్యాంకులతో స్ధానం సంపాదించుకున్నారు. దీనికి కొనసాగింపుగా మరొక అంతర్జాతీయ సదస్సును 
+                మొన్న  నిర్వహించాము. 
+              విద్యార్థుల ప్రగతే లక్ష్యంగా మా తెలుగుశాఖ పనిచేస్తున్నాము.</p>
+              <div class="Telugu_dept">
+             <img src="{% static 'images/Tel1.jpeg' %}" alt="tel1">
+              <img src="{% static 'images/Tel2.jpeg' %}" alt="tel2">
+             <img src="{% static 'images/Tel3.jpeg' %}" alt="tel3">
+             <img src="{% static 'images/Tel4.jpeg' %}" alt="tel4">
+             <img src="{% static 'images/Tel5.jpeg' %}" alt="tel5">
+             <img src="{% static 'images/Tel6.jpeg' %}" alt="tel6">
+             <img src="{% static 'images/Tel7.jpeg' %}" alt="tel7">
+             <img src="{% static 'images/Tel8.jpeg' %}" alt="tel8">
+             
+           </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>CHEMISTRY(H.O.D):</h1>
+            <p>DR.V.SWATHI</p>
+            <p>M.Sc Organic Chemistry , UGC-JRF , Ph.D</p>
+            <img src="{% static 'images/swathi.jpeg' %}" alt="swathi">
+            <p>
+                Chemistry is a scientific discipline that involves the study of matter, its compositions, properties and reactivity with other elements. It occupies an intermediate position between physics and biology. It is sometimes called the central science because it provides a foundation for understanding both basic and applied scientific disciplines at a fundamental level. 
+The Department of Chemistry has been there since the inception of this college, i.e., 2017 and it is the biggest department in the college. As our college TGSWRDC[W], Mahendrahills is a Life Science specialized college, Chemistry is common for all the courses offered here in the college. 
+We are having excellent faculty and good laboratory facilities.
+The Department has devotedly supported the student learning process throughout the academic year by training additional training classes for interested students. 
+A diligent effort was put in by each one of us in approaching future learners and assigning them with special tasks, followed by a scrupulous evaluation and discussion. These steps have supported the Department in building curiosity and enthuse with ambition in the hearts of the students to choose for PG in Chemistry.
+The scope and career opportunities were also shared in all the Career Guidance Sessions by the Department on fortnight basis. This would be the commitment and promise to the system from the end of Chemistry family.
+            </p>
+            <div class="Chemistry_dept">
+                <img src="{% static 'images/Chem5.jpeg' %}" alt="chem1">
+              <img src="{% static 'images/Chem1.jpeg' %}" alt="chem2">
+             <img src="{% static 'images/Chem3.jpeg' %}" alt="chem3">
+             <img src="{% static 'images/Chem4.jpeg' %}" alt="chem4">
+                
+</div>
+             
+           </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>BOTANY(H.O.D):</h1>
+            <p>M.VIJAYALAXMI</p>
+            <p>M.Sc Botany , M.ed , SET , Ph.D</p>
+            <img src="{% static 'images/Vijayalaxmi3.jpeg' %}" alt="Vijayalaxmi">
+            
+            <p>
+                The Department of Botany is committed to fostering a deep understanding of plant science and its vital role 
+                in sustaining life on Earth. Our goal is to inspire students to explore the fascinating world of plants, 
+                from their structure and function to their ecological and economic importance.
+
+                We strive to provide quality education through a blend of theoretical knowledge and practical experience. 
+                Our curriculum emphasizes areas such as plant diversity, physiology, genetics, ecology, and environmental conservation.
+                 Through laboratory work, field studies, and innovative projects, students gain hands-on learning and scientific skills.
+
+                The department also encourages research, creativity, and environmental awareness. We actively promote activities such as 
+                botanical exhibitions, eco-friendly initiatives, and scientific exploration to nurture curiosity and responsibility towards
+                 nature.
+
+              Our dedicated faculty members are committed to guiding students toward academic excellence and career success in fields such
+               as research, agriculture, environmental science, and biotechnology.
+
+             We believe that understanding plants is key to building a sustainable future.
+            </p>
+             <div class="Botny_dept">
+             <img src="{% static 'images/Botny1.jpeg' %}" alt="botny1">
+              <img src="{% static 'images/Botny2.jpeg' %}" alt="botny2">
+             <img src="{% static 'images/Botny3.jpeg' %}" alt="botny3">
+             <img src="{% static 'images/Botny4.jpeg' %}" alt="botny4">
+             
+             
+           </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>ZOOLOGY(H.O.D):</h1>
+            <p>B.PRATHYUSHA</p>
+            <p>M.Sc(Animal Biotechnology), SET , NET</p>
+            <img src="{% static 'images/Prathyusha.jpeg' %}" alt="">
+
+            <p>
+                Zoology is the scientific study of animals and their biological processes. It explores the structure, 
+                function, behavior, classification, evolution, and distribution of animal life. The subject integrates
+                 principles from genetics, ecology, physiology, and molecular biology to understand animal diversity 
+                 and adaptation. Zoology also examines the interactions between animals and their environments. 
+                 It plays a vital role in wildlife conservation, environmental management, and biodiversity protection. Through laboratory research,
+                 field studies, and modern scientific techniques, students gain practical and analytical skills.
+            </p>
+            <div class="Zoology_dept">
+             <img src="{% static 'images/Zoo1.jpeg' %}" alt="zoo1">
+              <img src="{% static 'images/Zoo2.jpeg' %}" alt="zoo2">
+             <img src="{% static 'images/Zoo3.jpeg' %}" alt="zoo3">
+             <img src="{% static 'images/Zoo4.jpeg' %}" alt="zoo4">
+             
+             </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>MICROBIOLOGY(H.O.D):</h1>
+            <p>DR.CH.SWAROOPA RANI</p>
+            <p>M.Sc Microbiology , Ph.D , SET , GATE</p>
+            <img src="{% static 'images/Swaroop_rani.jpeg'%}" alt="swaroop">
+            <p>
+                Microbiology is a specilaization course offered at TGSWRDC(W),MAHENDRAHILLS.
+                Our Department believes in dissemination of knowledge through interactive and practical teaching.
+                Microbiology lab is well equipped to conduct practicals dealing with academic curriculum.
+                Students are encouraged to do projects and also come up with thier own test hypothesis to invoke scientific
+                thinking which also lays a foundation for thier career in research.
+                The department frequently conducts activities that inculcate scientific thought among students such as writing and discussions , quiz , scientific model presentation, etc. Educational tours are planned 
+                to expose the students to various career options in microbiology.
+            </p>
+            <div class="Microbiology_dept">
+             <img src="{% static 'images/MB1.jpeg' %}" alt="mb1">
+              <img src="{% static 'images/MB2.jpeg' %}" alt="mb2">
+             <img src="{% static 'images/MB3.jpeg' %}" alt="mb3">
+             <img src="{% static 'images/MB4.jpeg' %}" alt="mb4">
+             
+             </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>BIOTECHNOLOGY(H.O.D):</h1>
+            <p>N.KAVITHA</p>
+            <p>M.Sc Biotechnology , APSET</p>
+            <img src="{% static 'images/Kavitha.jpeg' %}" alt="">
+            <p>
+                Biotechnology is the use of living organisms, cells, or biological systems to develop products and technologies that improve our lives and the health of our planet.
+
+Unlike a pure Biology department, a Biotechnology department is outcome-oriented. It’s not just about understanding life; it’s about engineering life to create a product. It requires a mindset that is half scientist and half engineer. Biotechnology bridges the gap between biological science and engineering. 
+
+ The undergraduate course  is aimed at providing a glimpse of all basic concepts that can be applied across various fields of biological sciences. The students are exposed to the major biotechnological practices hands-on during this tenure.
+
+The Department of Biotechnology was started in the year 2018 . We have always aspired for excellence through our systematic and dedicated approach to learning. We inculcate Academic discipline and competitive skills through our conceptual building programme. Our faculties are committed to the vision and mission of our organization.
+
+The future of biotechnology is incredibly vast because it essentially provides a "biological toolkit" to upgrade every major industry on Earth.  As we move toward 2040,We are transitioning from a petroleum-based economy to a bio-based economy,
+            </p>
+            <div class="Biotechnology_dept">
+             <img src="{% static 'images/BT1.jpeg' %}" alt="bt1">
+              <img src="{% static 'images/BT2.jpeg' %}" alt="bt2">
+             <img src="{% static 'images/BT3.jpeg' %}" alt="bt3">
+             <img src="{% static 'images/BT4.jpeg' %}" alt="bt4">
+              <img src="{% static 'images/BT5.jpeg' %}" alt="bt5">
+              <img src="{% static 'images/BT6.jpeg' %}" alt="bt6">
+             <img src="{% static 'images/BT7.jpeg' %}" alt="bt7">
+             <img src="{% static 'images/BT8.jpeg' %}" alt="bt8">
+             
+             </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>GENETICS(H.O.D):</h1>
+            <p>DR.MOHINI AIYENGAR</p>
+            <p>M.Sc Genetics , SET , Ph.D</p>
+            <img src="{% static 'images/Mohini.jpeg' %}" alt="">
+            <p>
+                Genetics is an important area of life science with a trans-disciplinary approach requiring close interactions with various disciplines including 
+                Chemistry, Statistics, Informatics, Medicine and Agriculture. The mission of the Department of Genetics is to promote excellence in education in
+                 the areas of classical genetics, human genetics, molecular genetics, bioinformatics, and Recombinant DNA technology. The Department is affiliated 
+                 to University College of Science, Osmania University Hyderabad. The department aims to inspire and educate young minds in various branches of Genetics.
+                  Geneticists are important in major scientific revolutions of humankind, exploring into the past and providing an unprecedented knowledge of the 
+                  biological world. 
+                Department of Genetics aims to provide basic and applied genetic learning and training at the interface between biology, chemistry and medicine in
+                 order to have a profound effect in the future. In the last few decades, the science of genetics has pervaded all aspects of biology so that it has 
+                 assumed a central position of great significance in biology as a whole. While on the one hand, genetics is used for a study of the mechanism of 
+                 heredity and variation, on the other hand it has provided tools for the study of the fundamental biological processes. The science of genetics 
+                 also had a tremendous impact in applied areas including medicine, agriculture, forestry, fisheries and having applicability in cancer research, 
+                 assessing newborn defects, Nutrigenomics, DNA sample analysis, etc.Our department offers a B.Sc. BGC Course in Genetics since academic session 
+                 2018-2019 at TSWRDC (W), Mahendra Hills. Course work includes full spectrum of genetics beginning with Classical Genetics, Human Genetics, bridging 
+                 the concepts of Cell Biology, Molecular Biology, Microbial Genetics, Bioinformatics, Biostatistics, Population Genetics and Genetic Engineering etc.
+                   As part of the curriculum the student’s talks, quiz competitions, flipped classes, laboratory sessions, research paper reading and assignments are 
+                   designed to be highly challenging, which paves the way for the students to bring out their intellectual and interactive skills in analysing scientific
+                    problems.
+            </p>
+            <div class="Genetics_dept">
+             <img src="{% static 'images/Gen1.jpeg' %}" alt="gen1">
+              <img src="{% static 'images/Gen2.jpeg' %}" alt="gen2">
+             <img src="{% static 'images/Gen3.jpeg' %}" alt="gen3">
+             <img src="{% static 'images/Gen4.jpeg' %}" alt="gen4">
+              
+             
+             </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>BIOCHEMISTRY(H.O.D):</h1>
+            <p>B.SIRISHA</p>
+            <p>M.Sc Biochemistry , CSIR-NET , GATE </p>
+            <img src="{% static 'images/Sirisha.jpeg' %}" alt="sirisha">
+            <p>
+                The B.Sc. Biochemistry programme was introduced in the academic year 2018–2019 at TSWRDC (W), Mahendrahills. The Department of Biochemistry is committed to developing and enhancing students’ understanding of the relationship between biological chemistry and human life, with a strong emphasis on the chemical basis of biological processes.
+The programme equips students with the ability to evaluate, interpret, and generate biochemical information at the molecular level, supported by hands-on laboratory training that prepares them to become competent professionals in the field of Biochemistry. The department is strengthened by well-qualified faculty with strong academic expertise and research experience, who actively mentor students and encourage them to pursue higher education and research careers.
+            </p>
+             <div class="Biochemistry_dept">
+             <img src="{% static 'images/BC1.jpeg' %}" alt="bc1">
+              <img src="{% static 'images/BC2.jpeg' %}" alt="bc2">
+             <img src="{% static 'images/BC3.jpeg' %}" alt="bc3">
+             <img src="{% static 'images/BC4.jpeg' %}" alt="bc4">
+             <img src="{% static 'images/BC5.jpeg' %}" alt="bc5">
+              <img src="{% static 'images/BC6.jpeg' %}" alt="bc6">
+             <img src="{% static 'images/BC7.jpeg' %}" alt="bc7">
+             <img src="{% static 'images/BC8.jpeg' %}" alt="bc8">
+              
+             
+             </div>
+
+        </div><br/>
+        <div class="hod-card">
+            <h1>NUTRITION(H.O.D):</h1>
+            <p>M.JYOTHIRMAYI</p>
+            <p>M.Sc Nutrition , NET</p>
+            <img src="{% static 'images/Jyothirmai.jpeg' %}" alt="jyothi">
+            <p>Nutrition and Dietetics is a specialization course offered at TSWRDC (W)mahendrahills. Nutrition integrates the sciences of
+                 physiology, biochemistry, chemistry and molecular biology to understand the complex interaction of foods and food components 
+                 on human health and disease. Food and Nutrition are important for human beings during health and disease.Nutrition and Dietetics
+                  are basic to all developmental programs. Knowledge of good nutrition and diet is essential for teachers , health professionals, 
+                  administrators and students of health sciences.
+                 We translate discoveries in nutrition science and clinical nutrition to the practice of dietetics and public health for all ages
+                This course explores the science behind nutrition , exploring nutrition across the lifespan,food in society,and the role of nutrition 
+                in health and disease.Their is a need for nutritionists who can explain the science underpinning the relatioinship between diet and
+                 disease to the general public.That's why studying a bachelor of Nutrition Science at TSWRDC-MAHENDRAHILLS is such a healthy investment.
+                </p>
+                <div class="Nutrition_dept">
+             <img src="{% static 'images/Nut1.jpeg' %}" alt="nut1">
+              <img src="{% static 'images/Nut2.jpeg' %}" alt="nut2">
+             <img src="{% static 'images/Nut3.jpeg' %}" alt="nut3">
+             <img src="{% static 'images/Nut4.jpeg' %}" alt="nut4">
+              
+             
+             </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>COMPUTER SCIENCE(H.O.D):</h1>
+            <p>DR.G.SUMALATHA</p>
+            <img src="{% static 'images/Sumalatha.jpeg' %}" alt="sumalatha">
+            <p>
+                Computer science is the combination of principles, theories and applications of the technologies that underlie the access to 
+                information. This science involves studying the structure, mechanization and expression of algorithms, coding, testing and 
+                implementation, which are methodical processes for solving problems.
+               Computer Science is one of the core subjects for the group namely B.Sc.MBCCSTo achieve excellence in computer science and to produce skilled 
+            intellectual graduates to meet current and future challenges in global scenario 
+           To prepare computer science graduates to be a lifelong learner, so that they can succeed in industry or to pursue higher 
+          studies or to become an entrepreneur. 
+        To enable the graduates to use modern tools, design and create novelty based products required for the society.
+            </p>
+             <div class="CompScience_dept">
+             <img src="{% static 'images/CS1.jpeg' %}" alt="cs1">
+              <img src="{% static 'images/CS2.jpeg' %}" alt="cs2">
+             <img src="{% static 'images/CS3.jpeg' %}" alt="cs3">
+             <img src="{% static 'images/CS4.jpeg' %}" alt="cs4">
+              
+             
+             </div>
+        </div><br/>
+        <div class="hod-card">
+            <h1>BIOINFORMATICS(H.O.D):</h1>
+            <p>DR.SURESH BASTIPATI</p>
+            <p>B.Tech , M.Tech , Ph.D</p>
+            <img src="{% static 'images/Suresh.jpeg' %}" alt="suresh">
+            <p>
+                The B.Sc. Bioinformatics program was initiated in 2021 by the Telangana Social Welfare institutions under the Government 
+                of Telangana to empower rural SC/ST students with interdisciplinary competencies at the intersection of Life Sciences and 
+                Information Technology. The program was designed to bridge the critical gap between biological sciences and computational 
+                technologies, particularly in the context of Telangana’s emergence as a Pharma, Biotechnology, and AI-driven innovation hub.
+Through a curriculum integrating molecular biology, data analytics, programming, and Artificial Intelligence applications in healthcare,
+ students are equipped with industry-relevant technical skills parallel to Computer Science graduates. The department actively facilitates 
+ internships, hands-on workshops, online guest lectures, and exposure to real-world bioinformatics tools and datasets. Students are encouraged
+  to participate in external internships and conferences to align with evolving market trends.
+The core objective of the program is to enable rural students to build sustainable careers in IT, AI-enabled healthcare, biotechnology 
+analytics, and software sectors, ensuring both academic excellence and socio-economic advancement.
+            </p>
+            <div class="BioInformatics_dept">
+             <img src="{% static 'images/BT1.jpeg' %}" alt="bi1">
+              <img src="{% static 'images/BT2.jpeg' %}" alt="bi2">
+             <img src="{% static 'images/BT3.jpeg' %}" alt="bi3">
+             <img src="{% static 'images/BT4.jpeg' %}" alt="bi4">
+              
+             
+             </div>
+
+        </div>
+        </div><br/>
+
+         <div class="hod-card">
+            <h1>LIBRARY(H.O.D):</h1>
+            <p>G.N.RAJINI</p>
+            <p>M.L.I.Sc , JRF-NET , SET</p>
+            <img src="{% static 'images/G.N.Rajini.jpeg' %}" alt="RAJINI">
+            <p>
+               The Library of TSWRDC (W) Mahendrahills was established in 2017 and functions as the knowledge hub and academic heart of the institution. It plays a vital role in supporting teaching, learning, and research activities by facilitating the acquisition, organization, and dissemination of knowledge resources. With the support of the library committee and management, the library continuously strives to provide quality services to students and faculty.
+The library has a rich collection of 4,351 textbooks (395 titles) and 1,973 reference books (378 titles), along with 8 newspapers (6 English and 2 Telugu). It also maintains books for competitive examinations such as CAT, MAT, JAM, CUET-PG, CPGET, and Group-II, along with select resources for PG entrance preparation. The collection has steadily grown since its inception, with significant additions each year to meet academic needs.
+Library services include circulation, reference and consultation, periodical services, career guidance, e-book support, job alerts, and current affairs updates. Books are issued to students and faculty for one semester, and nearly 20–50 transactions take place daily. The library also provides hard copies of open-access journals, maintains newspaper and current affairs clipping registers, and encourages reading habits through book reviews and celebration of important national days and anniversaries of eminent personalities.
+
+The library operates from 9:00 AM to 5:00 PM on all working days. All admitted students and faculty members are enrolled as library members. User education is a regular activity to help students effectively utilize available resources and services.
+
+Currently, the library occupies a carpet area of 11×9 meters and plans to expand vertically in the upcoming academic year to enhance infrastructure. In the future, the library aims to subscribe to the N-LIST program under the e-Shodh Sindhu consortium to access thousands of e-journals and e-books. It also plans to develop a dedicated library website, digital library, and institutional repository to provide 24/7 online access to resources for registered users.
+            </p>
+            <div class="Library_dept">
+             <img src="{% static 'images/Lib1.jpeg' %}" alt="lib1">
+              <img src="{% static 'images/Lib2.jpeg' %}" alt="lib2">
+             <img src="{% static 'images/Lib3.jpeg' %}" alt="lib3">
+             <img src="{% static 'images/Lib4.jpeg' %}" alt="lib4">
+              <img src="{% static 'images/Lib5.jpeg' %}" alt="lib4">
+              
+             
+             </div>
+             </div><br/>
+             <div class="hod-card">
+            <h1>SPORTS(HANDBALL):</h1>
+            <p>KM.PADMINI GUPTA</p>
+            <p>B.A , M.A , B.P.Ed,NCC(C)GRADE-A, SPORTS DIPLOMA NS NIS</p>
+            <img src="{% static 'images/Padmini_Gupta.jpeg' %}" alt="padmini">
+            <p>
+                My name is K.M Padmini Gupta, and I hail from  Aadarsh bazar Ghazipur Uttar Pradesh. I joined as an Handball coach  at the Social Welfare Residential Degree Women’s College, Mahendra Hills Handball Academy on 15th February 2021. I consider it a great honor and privilege to have received the opportunity to serve in the Social Welfare Residential Society and contribute to the development of young women athletes.
+
+Over the past five years of my service, our Handball have achieved remarkable success at the state level, winning 23 Gold medals, 23 Silver medals, and 16 Bronze medals, securing a total of 160 state-level medals. At the national level, 38  and 6 National bronze medals(merit) Handball have participated in various championships under my coaching guidance.
+
+What gives me immense satisfaction as a coach is witnessing students—many of whom had no prior sports background in their childhood—train consistently for three years at the degree level and rise to win state-level medals and represent at the national level. Their transformation and achievements stand as a testament to dedication, structured training, and teamwork.
+
+I sincerely acknowledge the constant encouragement and valuable support extended by our respected Principal, Dr. Snehalatha, along with the committed teaching staff, whose cooperation has played a crucial role in these accomplishments.
+
+As a professional coach, I remain committed to nurturing talent, instilling discipline, and striving for excellence in Handball.
+            </p>
+            <div class="Sports_dept">
+             <img src="{% static 'images/Sp1.jpeg' %}" alt="sp1">
+              <img src="{% static 'images/Sp2.jpeg' %}" alt="sp2">
+             <img src="{% static 'images/Sp3.jpeg' %}" alt="sp3">
+             <img src="{% static 'images/Sp4.jpeg' %}" alt="sp4">
+              
+             
+             </div>
+
+        </div><br/>
+        <div class="hod-card">
+            <h1>ATHELETICS:</h1>
+            <p>B.BIKSHAPATHI</p>
+            <p>B.A , B.P.Ed , UGDP.Ed ,Diploma in Atheletics</p>
+            <img src="{% static 'images/Bikshapathi.jpeg' %}" alt="bikshapathi">
+            <p>
+               The Library of TSWRDC (W) Mahendrahills was established in 2017 and functions as the knowledge hub and academic heart of the institution. It plays a vital role in supporting teaching, learning, and research activities by facilitating the acquisition, organization, and dissemination of knowledge resources. With the support of the library committee and management, the library continuously strives to provide quality services to students and faculty.
+The library has a rich collection of 4,351 textbooks (395 titles) and 1,973 reference books (378 titles), along with 8 newspapers (6 English and 2 Telugu). It also maintains books for competitive examinations such as CAT, MAT, JAM, CUET-PG, CPGET, and Group-II, along with select resources for PG entrance preparation. The collection has steadily grown since its inception, with significant additions each year to meet academic needs.
+Library services include circulation, reference and consultation, periodical services, career guidance, e-book support, job alerts, and current affairs updates. Books are issued to students and faculty for one semester, and nearly 20–50 transactions take place daily. The library also provides hard copies of open-access journals, maintains newspaper and current affairs clipping registers, and encourages reading habits through book reviews and celebration of important national days and anniversaries of eminent personalities.
+
+The library operates from 9:00 AM to 5:00 PM on all working days. All admitted students and faculty members are enrolled as library members. User education is a regular activity to help students effectively utilize available resources and services.
+
+Currently, the library occupies a carpet area of 11×9 meters and plans to expand vertically in the upcoming academic year to enhance infrastructure. In the future, the library aims to subscribe to the N-LIST program under the e-Shodh Sindhu consortium to access thousands of e-journals and e-books. It also plans to develop a dedicated library website, digital library, and institutional repository to provide 24/7 online access to resources for registered users.
+            </p>
+            <div class="Atheletics_dept">
+             <img src="{% static 'images/Ath1.jpeg' %}" alt="ath1">
+              <img src="{% static 'images/Ath2.jpeg' %}" alt="ath2">
+             <img src="{% static 'images/Ath3.jpeg' %}" alt="ath3">
+             <img src="{% static 'images/Ath4.jpeg' %}" alt="ath4">
+              <img src="{% static 'images/Ath5.jpeg' %}" alt="ath5">
+              
+             
+             </div>
+             </div>
+        </div>
+
+        
+
+    </body>
+</html>

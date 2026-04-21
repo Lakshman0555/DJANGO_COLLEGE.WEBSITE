@@ -1,0 +1,595 @@
+{% load static %}
+<html>
+    <head>
+       <style>
+        td,th{
+            border:2px solid black;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            padding: 5px;
+            border-radius: 5px;
+            border-color: rgb(35, 35, 30);
+            
+        }
+        table{
+            width: 100%;
+           
+        }
+        body{
+            background: 
+        linear-gradient(
+            rgba(255, 255, 255, 0.75),
+            rgba(255, 255, 255, 0.75)
+        ),
+        url("athletess.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        tr:hover{
+            background-color: #D6EEEE;
+            color: blue;
+        }
+        div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 140%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 8px;
+    margin-left: 5px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 20px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0); */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+.nav_bar ul{
+    list-style: none;
+    display: flex;              /* makes items side by side */
+    justify-content: space-around;
+    padding: 0;
+    margin: 0;
+}
+
+.nav_bar ul li{
+    border-right: 1px solid black;
+    padding: 8px 15px;
+}
+
+.nav_bar ul li:last-child{
+    border-right: none;
+}
+
+.nav_bar ul li a{
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+
+.nav_bar ul li a:hover{
+    color: red;
+    text-decoration: underline;
+}
+.atheletes{
+    display: flex;
+    gap: 15px;                 /* space between images */
+    justify-content: center;   /* center images */
+    align-items: center;
+    flex-wrap: wrap;           /* responsive */
+}
+
+.atheletes img{
+    width: 220px;              /* adjust as needed */
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px dotted #333;
+}
+.atheletes img:hover{
+    border-color: yellow;
+}
+.pg_container {
+    display: flex;
+    flex-wrap: wrap;        /* moves images to next row */
+    gap: 15px;              /* space between images */
+    justify-content: center;/* center align */
+}
+
+.pg_container img {
+    border: 2px dotted green;
+    width: 220px;           /* adjust size as needed */
+    height: 280;
+    border-radius: 20px;
+    transition: 0.3s;
+    object-fit: cover;
+}
+.pg_container img:hover{
+    border-color: red;
+    border-radius: 20px;
+}
+.Skill_development {
+    background-color: #f4f4f4;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 40px;
+    border: 2px dotted black;
+}
+
+.Skill_development h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f4e79;
+}
+
+.Skill_development p {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.skill-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill-images img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border: 2px dotted black;
+}
+.Cultural_development {
+    background-color: #f4f4f4;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 40px;
+    border: 2px dotted black;
+}
+
+.Cultural_development h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f4e79;
+}
+
+.Cultural_development p {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.Cultural-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.Cultural-images img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border: 2px dotted black;
+}
+
+       </style>
+    </head>
+    <body>
+         <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp' %}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+       <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{% url 'home' %}" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'about' %}">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'departments' %}">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="{% url 'academics' %}">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'admissions' %}">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'gurukul_facilities' %}">Gurukul facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'achievements' %}">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'placements' %}">Placements</a>
+  </li>
+</ul>
+           
+        </div>
+        <div>
+            <center><h1 style="background-color: yellow;color: red;font-family: 'Times New Roman', Times, serif;border: 2px solid blue;">Achievements</h1></center>
+            <h1>HANDBALL-SECTION:</h1>
+            <table>
+                <tr>
+                    <th>S.No</th>
+                    <th>Name of the Student</th>
+                    <th>Medal</th>
+                    <th>Event</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>01</td>
+                    <td>P.Pooja</td>
+                    <td>Gold</td>
+                    <td>Handball Championship</td>
+                    <td>2023-24</td>
+                </tr>
+                 <tr>
+                    <td>02</td>
+                    <td>Ch.Krishnaveni</td>
+                    <td>Silver</td>
+                    <td>Handball Championship</td>
+                    <td>2023-24</td>
+                </tr>
+                 <tr>
+                    <td>03</td>
+                    <td>E.Akhila</td>
+                    <td>Bronze</td>
+                    <td>Handball Championship</td>
+                    <td>2023-24</td>
+                </tr>
+                 <tr>
+                    <td>04</td>
+                    <td>D.Poojitha</td>
+                    <td>Gold</td>
+                    <td>53rd Telangana Handball State_level</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>05</td>
+                    <td>B.Kavya</td>
+                    <td>Bronze</td>
+                    <td>53rd Telangana Handball State_level</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>06</td>
+                    <td>B.Kalpana</td>
+                    <td>Silver</td>
+                    <td>Senior State Meet</td>
+                    <td>2024-25</td>
+                </tr>
+                 <tr>
+                    <td>07</td>
+                    <td>Triveni</td>
+                    <td>Bronze</td>
+                    <td>Senior State Meet</td>
+                    <td>2024-25</td>
+                </tr>
+                 <tr>
+                    <td>08</td>
+                    <td>B.Meenakshi</td>
+                    <td>Silver</td>
+                    <td>Junior State Meet</td>
+                    <td>2025</td>
+                </tr>
+                 <tr>
+                    <td>09</td>
+                    <td>A.Aishwarya</td>
+                    <td>Gold</td>
+                    <td>Junior State Meet</td>
+                    <td>2025</td>
+                </tr>
+                 <tr>
+                    <td>10</td>
+                    <td>B.Kalpana</td>
+                    <td>Bronze</td>
+                    <td>South International Senior(TN)</td>
+                    <td>2025</td>
+                </tr>
+                 <tr>
+                    <td>11</td>
+                    <td>A.Pooja</td>
+                    <td>Silver</td>
+                    <td>CM Cup State_level</td>
+                    <td>2026</td>
+                </tr>
+                 <tr>
+                    <td>12</td>
+                    <td>B.Nandhini</td>
+                    <td>Gold</td>
+                    <td>CM Cup State_level</td>
+                    <td>2026</td>
+                </tr>
+                 <tr>
+                    <td>13</td>
+                    <td>K.Shreneetha</td>
+                    <td>Gold</td>
+                    <td>CM Cup State_level</td>
+                    <td>2026</td>
+                </tr>
+                 <tr>
+                    <td>14</td>
+                    <td>B.Kalpana</td>
+                    <td>Gold</td>
+                    <td>CM Cup State_level</td>
+                    <td>2026</td>
+                </tr>
+                 <tr>
+                    <td>15</td>
+                    <td>B.Jyothi</td>
+                    <td>Gold</td>
+                    <td>CM Cup State_level</td>
+                    <td>2026</td>
+                </tr>
+            </table>
+            <h1>Athletics:</h1>
+            <table>
+                <tr>
+                    <th>S.No</th>
+                    <th>Name of the Student</th>
+                    <th>State Level Medals</th>
+                    <th>National Level Participation</th>
+                </tr>
+                <tr>
+                    <td>01</td>
+                    <td>N.Anusha</td>
+                    <td>State Level Medal-2</td>
+                    <td>National Participation-2</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>N.Bucchamma</td>
+                    <td>State Level Medal-17</td>
+                    <td>National Participation-3</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>P.Usharani</td>
+                    <td>State Level Medal-12</td>
+                    <td>National Participation-2</td>
+                </tr>
+            </table>
+        </div><br/>
+        <div class="atheletes">
+            <img src="{% static 'images/Athlete1.jpeg' %}" alt="athlete pics">
+            <img src="{% static 'images/Athlete2.jpeg' %}" alt="athlete pics">
+            <img src="{% static 'images/Athlete3.jpeg' %}" alt="athlete pics">
+            <img src="{% static 'images/Athlete4.jpeg' %}" alt="athlete pics">
+
+        </div>
+        <h1>POST-GRADUATION PROGRAMME:</h1>
+        <div class="pg_container">
+            
+            <img src="{% static 'images/pg1.jpeg' %}" alt="pg1">
+            <img src="{% static 'images/pg2.jpeg' %}" alt="pg2">
+            <img src="{% static 'images/pg3.jpeg' %}" alt="pg3">
+            <img src="{% static 'images/pg4.jpeg' %}" alt="pg4">
+            <img src="{% static 'images/pg5.jpeg' %}" alt="pg5">
+            <img src="{% static 'images/pg6.jpeg' %}" alt="pg6">
+            <img src="{% static 'images/pg7.jpeg' %}" alt="pg7">
+            <img src="{% static 'images/pg8.jpeg' %}" alt="pg8">
+            <img src="{% static 'images/pg9.jpeg' %}" alt="pg9">
+            <img src="{% static 'images/pg10.jpeg' %}" alt="pg10">
+            <img src="{% static 'images/pg11.jpeg' %}" alt="pg11">
+            <img src="{% static 'images/pg12.jpeg' %}" alt="pg12">
+            <img src="{% static 'images/pg13.jpeg' %}" alt="pg13">
+            <img src="{% static 'images/pg14.jpeg' %}" alt="pg14">
+            <img src="{% static 'images/pg15.jpeg' %}" alt="pg15">
+            <img src="{% static 'images/pg16.jpeg' %}" alt="pg16">
+            <img src="{% static 'images/pg17.jpeg' %}" alt="pg17">
+            <img src="{% static 'images/pg18.jpeg' %}" alt="pg18">
+
+        </div>
+        <br/>
+        <div>
+            <table>
+                <tr>
+                    <th>S.No</th>
+                    <th>Name of the Student</th>
+                    <th>Admitted Course</th>
+                    <th>University</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>01</td>
+                    <td>K.Rani</td>
+                    <td>M.Sc Chemistry</td>
+                    <td>NIT WARANGAL</td>
+                    <td>2020</td>
+                </tr>
+                 <tr>
+                    <td>02</td>
+                    <td>S.Yamini Supriya</td>
+                    <td>Integrated Ph.d in Animal Biotechnology</td>
+                    <td>HYDERABAD UNIVERSITY</td>
+                    <td>2020</td>
+                </tr>
+                 <tr>
+                    <td>03</td>
+                    <td>SK.Irshad</td>
+                    <td>M.A Education</td>
+                    <td>Azim Premji University</td>
+                    
+                    <td>2020</td>
+                </tr>
+                 <tr>
+                    <td>04</td>
+                    <td>Sandhya</td>
+                    <td>M.Sc Chemistry</td>
+                    <td>Hyderabad Central University</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>05</td>
+                    <td>Madhuri</td>
+                    <td>M.A Telugu</td>
+                    <td>Hyderabad Central University</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>06</td>
+                    <td>Mounika</td>
+                    <td>M.Sc Botany</td>
+                    <td>Osmania University</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>07</td>
+                    <td>Sri Vidya</td>
+                    <td>M.A Education</td>
+                    <td>Azim Premji University</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>08</td>
+                    <td>G.Akanksha</td>
+                    <td>M.Sc Forensic Science</td>
+                    <td>Osmania University</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>09</td>
+                    <td>P.Sravani</td>
+                    <td>M.Sc Zoology</td>
+                    <td>Central University of Kerala</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>10</td>
+                    <td>A.Jhansi</td>
+                    <td>M.Sc in Public Health</td>
+                    <td>Hyderabad Central University</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>11</td>
+                    <td>K.Sudha</td>
+                    <td>M.Sc in Public Health</td>
+                    <td>Hyderabad Central University</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>12</td>
+                    <td>S.Navya</td>
+                    <td>M.Sc of Zoology</td>
+                    <td>Central University of Kerala</td>
+                    <td>2024</td>
+                </tr>
+                 <tr>
+                    <td>13</td>
+                    <td>P.Abhinaya</td>
+                    <td>M.A.French</td>
+                    <td>Pondicherry</td>
+                    <td>2025</td>
+                </tr>
+                 <tr>
+                    <td>14</td>
+                    <td>P.Niharika</td>
+                    <td>M.Sc Plant Biotechnology</td>
+                    <td>Shatavahana University</td>
+                    <td>2025</td>
+                </tr>
+            </table>
+        </div>
+        <div class="Skill_development">
+    <h1>SKILL DEVELOPMENT BASED ACHIEVEMENTS</h1>
+
+    <p>
+        The National seminar on Artificial Intelligence which was held in March 2025 at Wargal served as a platform to 
+        explore recent innovations, applications and future opportunities across various sectors. The seminar witnessed 
+        active participation from students including A. Ankitha, T. Rohini, P. Prathyusha, Sravani, Akshaya and Spoorthi.
+        <br><br>
+        We are proud to share that our student P. Abhinaya secured a prize in the painting competition conducted at 
+        Osmania University in the year 2025. The event provided a creative platform for students from various institutions 
+        to showcase their aesthetic talent and innovative ideas through colors and themes.
+    </p>
+
+    <div class="skill-images">
+        <img src="{% static 'images/Skill1.jpeg' %}" alt="skill1">
+        <img src="{% static 'images/Skill2.jpeg' %}" alt="skill2">
+        <img src="{% static 'images/Skill3.jpeg' %}" alt="skill3">
+    </div>
+</div>
+<div class="Cultural_development">
+    <h1>CULTURAL DEVELOPMENT BASED ACHIEVEMENTS(కల్చరల్ టీమ్)</h1>
+
+    <p>తెలంగాణ సాంఘిక సంక్షేమ మహిళ డిగ్రీ కళాశాల నందు సాంస్కృతిక విభాగం- విద్యార్థుల సృజనాత్మక కళలకు వేదిక కల్పించడమే ధ్యేయంగా పనిచేస్తున్నది. మా విభాగం వారు కళలు, సాంప్రదాయ విలువలు మరియు వారసత్వాన్ని పరిరక్షించడానికి, ప్రోత్సహించడానికి మరియు ప్రదర్శించటానికి అనేక కార్యక్రమాలను నిర్వహిస్తున్నాము. 
+   జాతీయ పండుగల నిర్వహణతో పాటు మన సంస్కృతి సాంప్రదాయాలను తెలిపే కార్తీక వన మహోత్సవాలు, గోరింటాకు పండగ, వినాయక చవితి, బతుకమ్మ, క్రిష్టమస్, సంక్రాంతి ముగ్గుల పోటీ, ఉగాది వంటి పండగల వైశిష్యాన్ని తెలిపే కార్యక్రమాలను నిర్వహించాము. అంతేకాకుండా మహిళా దినోత్సవం వేడుకను జరిపి మహిళా సాధికారత గురించి తెలియజేశాము.
+        
+        <br>
+        ఉస్మానియా యూనివర్సిటీ వారు నిర్వహించిన పోటీలలో ఏకపాత్రాభినయం, నృత్యం, చిత్రలేఖనంలో ప్రధమ బహుమతి గెలుపొందాము.
+    </p>
+
+    <div class="Cultural-images">
+        <img src="{% static 'images/Cul1.jpeg' %}" alt="cul1">
+        <img src="{% static 'images/Cul2.jpeg' %}" alt="cul2">
+        <img src="{% static 'images/Cul3.jpeg' %}" alt="cul3">
+        <img src="{% static 'images/Cul4.jpeg' %}" alt="cul3">
+        <img src="{% static 'images/Cul5.jpeg' %}" alt="cul3">
+        <img src="{% static 'images/Cul6.jpeg' %}" alt="cul3">
+        <img src="{% static 'images/Cul7.jpeg' %}" alt="cul3">
+        <img src="{% static 'images/Cul8.jpeg' %}" alt="cull3">
+        <img src="{% static 'images/Cul9.jpeg' %}" alt="cul3">
+        <img src="{% static 'images/Cul10.jpeg' %}" alt="cul3">
+    </div>
+</div>
+    </body>
+</html>

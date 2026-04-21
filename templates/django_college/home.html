@@ -1,0 +1,140 @@
+{% load static %}
+<html>
+    <head>
+     <title>Mahendrahills College</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <style>
+      div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 140%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 8px;
+    margin-left: 5px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 20px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0);  */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+div.para h3{
+    font-weight: bolder;
+    font-size: 45px;
+    color: rgb(235, 6, 22);
+    
+}
+
+div.para p,div.para h3{
+     color:floralwhite; 
+    font-size: 30px;
+    font-style:oblique;
+    margin-left: 5px;
+    padding-left: 3px;
+}
+div.main{
+    background-image: url("{% static 'images/building.jpeg'%}");
+}
+ 
+    </style>
+    </head>
+    <body>
+     <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp'%}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+        <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="home.html" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="about.html">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="departments.html">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="academics.html">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="admissions.html">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="Gurukul_facilities.html">Gurukul facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="achievements.html">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="Contact.html">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="Placements.html">Placements</a>
+  </li>
+</ul>
+           
+        </div><br/>
+        <div class="para">
+            <h3>
+                WELCOME TO TGSWRDC MAHENDRAHILLS:
+            </h3>
+            <p>
+                
+                    Telangana social welfare Residencial degree and pg college,Mahendrahills is a state government - affiliate  
+                    institution established in 2017 in medchal Malkajgiri, Telangana. It offers quality undergraduate and
+                 postgraduate programmes in arts, science, commerce management computers applications under <a href="https://www.osmania.ac.in/#gsc.tab=0">Osmania University</a>.
+                  The college focuses on holistic development through academic excellence, experience faculty, modern facilities 
+                  and supportive learning environments to prepare students for future careers and personal growth.
+                
+                
+            </p>
+        </div>
+     </div>
+    </body>
+</html>

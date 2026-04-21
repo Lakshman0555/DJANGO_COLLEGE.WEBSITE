@@ -1,0 +1,308 @@
+{% load static %}
+<html>
+    <head>
+       <style>
+        body {
+            margin: 0;   /* removes default spacing */
+        }
+
+        h1 {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        img {
+            width: 100%;        /* makes image fit page width */
+            height: auto;       /* keeps image proportion correct */
+            display: block;     /* removes small bottom gap */
+        }
+        .hs-gurukul {
+    display: flex;              /* makes content side by side */
+    align-items: center;        /* vertical alignment */
+    justify-content: space-between;
+    gap: 40px;                  /* space between text and image */
+    padding: 40px;
+    background-color: black;
+    color: azure;
+    border-radius: 20px;
+}
+
+.hs-gurukul p {
+    flex: 1;                    /* text takes available space */
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.hs-gurukul img {
+    flex: 1;
+    max-width: 400px;
+    height: 450px;
+    border-radius: 15px ;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+/* Main container */
+.wellness-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    padding: 50px;
+}
+
+/* Individual card */
+.hs-gurukul1 {
+    background: #ffffff;
+    border-radius: 20px 0px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    height: 520px;  /* Equal height cards */
+    transition: transform 0.3s ease;
+    border: 4px double black;
+}
+
+.hs-gurukul1:hover {
+    transform: translateY(-10px);
+}
+
+/* Image container inside card */
+.hs-gurukul1 img {
+    width: 100%;
+    height: 150px;   /* equal image height */
+    object-fit: cover;
+}
+
+/* Text fixed at bottom */
+.hs-gurukul1 p {
+    margin-top: auto;    /* pushes text to bottom */
+    padding: 20px;
+    background: #f5f6fa;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.6;
+}
+/* NAVBAR */
+div.nav_bar{
+    background-color: yellow;
+    font-style: italic;
+    font-size: 140%;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding-left: 8px;
+    margin-left: 7px;
+}
+div ul li{
+    border-right: 1px solid black;
+}
+div ul li:last-child {
+  border-right: none;
+}
+div p pre{
+    font-size: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.college_name {
+     display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    padding: 15px;
+    /* background: linear-gradient(to right, #cfd9df, #e2ebf0);  */
+}
+
+.college_name h2 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+#img1, #img2, #img3 {
+    height: 90px;
+}
+
+/* Force Telangana logo to center */
+#img2 {
+    justify-self: center;
+}
+.nav_bar ul {
+    list-style: none;      /* remove bullets */
+    display: flex;         /* makes items side by side */
+    margin: 0;
+    padding: 10px;
+}
+
+.nav_bar ul li {
+    padding: 5px 14px;
+}
+
+.nav_bar ul li a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+
+
+    </style>
+    </head>
+    <body>
+         <div class="main">
+           <div class="college_name">
+             
+            <img id="img1" src="{% static 'images/tswreis logo.webp'%}" alt="college logo">
+            
+            
+            <h2>TELANGANA SOCIAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN, MAHENDRAHILLS </h2>
+           
+                
+            <img style="align-items:center;"  id="img2" src="{% static 'images/TS logo.webp' %}" alt="Telangana logo">
+            
+            
+             <img id="img3" src="{% static 'images/OU 2 LOGO.webp' %}" alt="ou logo">
+            
+             
+        </div>
+        <div class="nav_bar">
+           
+           
+        <ul class="nav nav-pills nav-fill">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{% url 'home' %}" >Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'about' %}">About</a>
+  </li>
+  
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'departments' %}">Departments</a>
+  </li>
+  
+   <li class="nav-item">
+    <a class="nav-link" href="{% url 'academics' %}">Academics</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'admissions' %}">Admissions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'gurukul_facilities' %}">Gurukul facilities</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'achievements' %}">Achievements</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{% url 'placements' %}">Placements</a>
+  </li>
+</ul>
+           
+        </div><br/>
+        <center><h1>GURUKUL FACILITIES</h1></center>
+        <img src="{% static 'images/gurukul.jpg' %}" alt="gurukul"><br/>
+        <div class="hs-gurukul">
+            <p>
+                NAME: Dr.NEELOJI SAROJA<BR/>
+                QUALIFICATION: B.A.M.S , MD(AYURVEDHA SIDDHANTHA) , PGDGC <BR/>
+                At Wellness centre at TGSWRDC Mahendrahills under the supervision of Dr.Neeloji Saroja  all students and staff health issues
+                 are taken care, as prevention is better than cure all are motivated to change their life style by incorporating yoga, 
+                 physical exercise,walk, meditation, healthy diet in time, having a sound sleep and have overall health and happiness in 
+                 their lives.
+                 Mistakes of students are addressed in a very gentle manner and counseling is done to have positive attitude towards
+                  their life and relations.
+
+                Regular psychology classes are taken and few training sessions also arranged for the mental well-being of students.
+                 Regular health checks done and all chronic issues taken care with special focus.
+
+                Interested students are trained in life saving techniques and in  identification of few general/seasonal  health issues
+                 which may land up in emergencies in the form of verbal classes, pictorial charts and skits.
+            </p>
+            <img src="{% static 'images/hs.jpg' %}" alt="hs-gurukul">
+           
+        </div><br/>
+        <div class="wellness-cards">
+        <div class="hs-gurukul1">
+            <img src="{% static 'images/hs1.jpg' %}" alt="hs-gurukul">
+            <img src="{% static 'images/hs2.jpg' %}" alt="hs-gurukul">
+            <img src="{% static 'images/hs19.jpg' %}" alt="hs-gurukul">
+            <p>
+              Hb camp organised in collaboration with PHC narepally for identifying anaemia
+               cases and treating them with supplements and special diet 
+            </p>
+            
+           
+        </div>
+        
+         <div class="hs-gurukul1">
+            <img src="{% static 'images/hs6.jpg' %}" alt="hs-gurukul">
+            <img src="{% static 'images/hs7.jpg' %}" alt="hs-gurukul">
+            <img src="{% static 'images/hs9.jpg' %}" alt="hs-gurukul">
+            
+            <p>
+              NDD(National deworming day) program organised by Dr.Saroja 
+              Neeloji in collaboration with PHC narepally to eradicate 
+              intestinal worms infestation in students.
+            </p>
+            
+           
+        </div>
+        <div class="hs-gurukul1">
+            <img src="{% static 'images/hs66.jpg' %}" alt="hs-gurukul">
+             <img src="{% static 'images/hs22.jpg' %}" alt="hs-gurukul">
+             <img src="{% static 'images/hs55.jpg' %}" alt="hs-gurukul">
+            
+            
+            <p>
+              Ayurveda batukamma with song
+            </p>
+            
+           
+        </div>
+        <div class="hs-gurukul1">
+            <img src="{% static 'images/hs12.jpg' %}" alt="hs-gurukul">
+            <img src="{% static 'images/hs11.jpg' %}" alt="hs-gurukul">
+            <img src="{% static 'images/hs44.jpg' %}" alt="hs-gurukul">
+            
+            <p>
+              Yoga week 18-24th june organised by Dr.Saroja Neeloji doctor 
+              at wellness centre to educate students about the role of yoga
+               in mental and physical well-being
+            </p>
+            
+           
+        </div>
+        <div class="hs-gurukul1">
+            <img src="{% static 'images/hs13.jpg' %}" alt="hs-gurukul">
+            <img src="{% static 'images/hs14.jpg' %}" alt="hs-gurukul">
+             <img src="{% static 'images/hs15.jpg' %}" alt="hs-gurukul">
+            
+            <p>
+              Demo session on simple accupressure for health organized
+               in collaboration with  Mr.Ravinder Raju accupressure  
+               trainer, vidyaratna awardee
+            </p>
+            
+           
+        </div>
+         <div class="hs-gurukul1">
+            <img src="{% static 'images/hs16.jpg' %}" alt="hs-gurukul">
+            <img src="{% static 'images/hs17.jpg' %}" alt="hs-gurukul">
+             <img src="{% static 'images/hs18.jpg' %}" alt="hs-gurukul">
+            
+            <p>
+              Yoga week 18-24th june organised by Dr.Saroja Neeloji 
+              doctor at wellness centre to educate students about the 
+              role of yoga in mental and physical well-being
+            </p>
+            
+           
+        </div>
+        </div><br/>
+        <center><h1 style="background-color: lightblue;">COMMON DIETPLAN FOR THE RESIDENTIAL DEGREE COLLEGES & POST METRIC HOSTELS</h1></center>
+        <img src="{% static 'images/hs67.jpg' %}" alt="diet-plan">
+
+        
+        
+
+    </body>
+</html>
